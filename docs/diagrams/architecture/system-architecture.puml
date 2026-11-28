@@ -1,0 +1,68 @@
+
+@startuml
+
+title UniTrack - System Architecture
+
+top to bottom direction
+
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam defaultFontName Arial
+
+actor "Visitor / Student" as USER
+
+rectangle "Client Environment" {
+    component "Web Browser" as BROWSER
+
+    component "React SPA\nTypeScript + Vite" as FRONTEND
+}
+
+rectangle "UniTrack Backend" {
+
+    component "REST API\nFastAPI /api/v1" as API
+
+    component "Authentication and\nAuthorization" as AUTH
+
+    component "Application Services" as SERVICES
+
+    component "Academic Domain Logic" as DOMAIN
+
+    component "Repositories\nSQLAlchemy" as REPOSITORIES
+}
+
+database "PostgreSQL" as DB {
+    component "Academic Domain Tables" as ACADEMIC_DB
+    component "Authentication Sessions" as SESSION_DB
+}
+
+USER --> BROWSER : Interacts with
+BROWSER --> FRONTEND : Executes SPA
+
+FRONTEND --> API : HTTP(S) / JSON\nSession cookie
+
+API --> AUTH : Validate access
+API --> SERVICES : Execute use cases
+
+AUTH --> REPOSITORIES : Session and identity lookup
+
+SERVICES --> DOMAIN : Apply business rules
+SERVICES --> REPOSITORIES : Read and write data
+
+REPOSITORIES --> DB : SQL / Transactions
+
+note right of DOMAIN
+    Framework-independent
+    academic calculations.
+
+    Decimal arithmetic and
+    academic status determination.
+end note
+
+note right of DB
+    Five academic domain tables.
+
+    One technical authentication
+    session table.
+end note
+
+@enduml

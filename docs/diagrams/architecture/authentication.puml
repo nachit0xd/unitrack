@@ -1,0 +1,77 @@
+
+@startuml
+
+title UniTrack - Authentication Session Lifecycle
+
+skinparam shadowing false
+
+actor Student
+participant "React SPA" as UI
+participant "FastAPI Router" as API
+participant "Authentication Service" as AUTH
+database "PostgreSQL" as DB
+
+== Login ==
+
+Student -> UI : Enter email and password
+UI -> API : POST /auth/login\nCredentials + CSRF header
+API -> AUTH : Authenticate user
+AUTH -> AUTH : Validate origin and attempt limits
+AUTH -> DB : Find normalized email
+DB --> AUTH : User or no matching record
+AUTH -> AUTH : Verify Argon2id password
+
+alt Valid credentials
+
+    AUTH -> AUTH : Generate random opaque token
+    AUTH -> AUTH : Compute SHA-256 token hash
+    AUTH -> DB : Insert user session
+    DB --> AUTH : Transaction committed
+    AUTH --> API : Authentication successful
+    API --> UI : Success + HttpOnly cookie
+    UI --> Student : Display dashboard
+
+else Invalid credentials
+
+    AUTH --> API : Authentication rejected
+    API --> UI : Generic authentication error
+    UI --> Student : Display feedback
+
+end
+
+== Protected Request ==
+
+UI -> API : Protected request + cookie
+API -> AUTH : Validate session token
+AUTH -> DB : Find session by token hash
+DB --> AUTH : Session metadata
+
+alt Session valid
+
+    AUTH --> API : Authenticated user identity
+    API -> DB : Authorized resource query
+    DB --> API : Authorized result
+    API --> UI : Response
+
+else Session invalid
+
+    AUTH --> API : Authentication required
+    API --> UI : 401 Unauthorized
+    UI -> UI : Clear private application cache
+    UI --> Student : Display login page
+
+end
+
+== Logout ==
+
+Student -> UI : Request logout
+UI -> API : POST /auth/logout\nCookie + CSRF header
+API -> AUTH : Revoke current session
+AUTH -> DB : Set revoked_at
+DB --> AUTH : Transaction committed
+AUTH --> API : Session revoked
+API --> UI : Success + Expire cookie
+UI -> UI : Cancel queries and clear private cache
+UI --> Student : Return to public context
+
+@enduml

@@ -7,8 +7,8 @@
 |---|---|
 | Project | UniTrack |
 | Document | Database Design |
-| Version | 1.0 |
-| Status | Initial Physical Database Design Specification |
+| Version | 1.1 |
+| Status | Physical Database and Authentication Persistence Specification |
 | Project Phase | Phase 0 - Planning and Design |
 | Target DBMS | PostgreSQL |
 
@@ -831,10 +831,16 @@ A separate dashboard relation is not required.
 | universities | Institutional management is outside the MVP. |
 | assessment_types | Formal assessment classifications are not required. |
 | notifications | Notification functionality is outside the MVP. |
-| user_sessions | Pending authentication architecture decisions. |
+| user_sessions | Included as a technical relation supporting persistent authentication sessions. |
 
 Excluded relations may be reconsidered if future
 requirements introduce an independent persistence need.
+
+The user_sessions relation is part of the technical
+authentication persistence model rather than the
+academic conceptual domain.
+
+Its physical specification is defined in Section 17.8.
 
 ## 12. Normalization Analysis
 
@@ -1972,18 +1978,27 @@ until their corresponding implementation is completed.
 
 ### 17.6. Technical Persistence Boundary
 
-The physical model currently covers the five primary
-academic domain tables.
+The physical database model distinguishes between
+academic domain relations and technical persistence
+relations.
 
-Authentication session persistence, token revocation,
-operational logging, and additional technical storage
-are not fully specified by this model.
+The five academic domain relations remain unchanged:
 
-These requirements shall be evaluated during
-architecture and authentication design.
+- users
+- academic_periods
+- courses
+- assessments
+- calendar_events
 
-Additional technical relations may be introduced
-without changing the approved academic domain model.
+Authentication session persistence is implemented
+through the additional user_sessions relation.
+
+The technical authentication model does not modify
+the academic conceptual entity catalog.
+
+Additional infrastructure persistence structures
+may be introduced when justified by subsequent
+implementation requirements.
 
 ### 17.7. Database Implementation Status
 
@@ -1995,6 +2010,236 @@ to the UniTrack development database.
 Database roles, migration execution, integration tests,
 concurrency tests, and performance verification remain
 pending implementation.
+
+### 17.8. Authentication Persistence Model
+
+#### 17.8.1. Purpose
+
+The authentication persistence model supports opaque
+server-side sessions with explicit expiration,
+inactivity tracking, and revocation.
+
+Authentication session behavior is defined in the
+[Software Architecture](architecture.md) document.
+
+The user_sessions relation is a technical persistence
+structure rather than an academic domain entity.
+
+#### 17.8.2. Logical Relation
+
+    user_sessions (
+        id PK,
+        user_id FK,
+        token_hash AK,
+        created_at,
+        last_seen_at,
+        expires_at,
+        revoked_at
+    )
+
+Primary key:
+
+- id
+
+Foreign key:
+
+- user_id references users.id
+
+Alternate candidate key:
+
+- token_hash
+
+Nullable attribute:
+
+- revoked_at
+
+#### 17.8.3. Technical Relationship
+
+| ID | Parent | Dependent | Cardinality |
+|---|---|---|---|
+| REL-005 | users | user_sessions | One-to-many |
+
+A user may have zero or multiple authentication
+sessions.
+
+Each authentication session belongs to exactly
+one user.
+
+The owning user shall remain immutable throughout
+the session lifecycle.
+
+#### 17.8.4. Data Dictionary
+
+| Attribute | PostgreSQL Type | Nullable | Default | Description |
+|---|---|---|---|---|
+| id | UUID | No | gen_random_uuid() | Internal session identifier. |
+| user_id | UUID | No | None | Authenticated user associated with the session. |
+| token_hash | VARCHAR(64) | No | None | Hexadecimal SHA-256 hash of the session token. |
+| created_at | TIMESTAMPTZ | No | CURRENT_TIMESTAMP | Session creation instant. |
+| last_seen_at | TIMESTAMPTZ | No | CURRENT_TIMESTAMP | Latest recorded activity instant. |
+| expires_at | TIMESTAMPTZ | No | None | Absolute session expiration. |
+| revoked_at | TIMESTAMPTZ | Yes | NULL | Explicit session revocation instant. |
+
+The relation does not use the general updated_at
+lifecycle attribute.
+
+Session-specific timestamps represent the relevant
+authentication lifecycle information.
+
+#### 17.8.5. Constraints
+
+| Constraint | Purpose |
+|---|---|
+| pk_user_sessions | Unique session identity. |
+| fk_user_sessions_users | Mandatory reference to an existing user. |
+| uq_user_sessions_token_hash | Unique session token hash. |
+| ck_user_sessions_token_hash | Valid lowercase hexadecimal SHA-256 representation. |
+| ck_user_sessions_temporal | Finite and consistent session timestamps. |
+
+The user foreign key uses:
+
+- ON DELETE CASCADE.
+- ON UPDATE RESTRICT.
+
+Session records have no independent lifecycle
+after their associated user is deleted.
+
+Existing academic user deletion restrictions
+remain unchanged.
+
+#### 17.8.6. Temporal Integrity
+
+The session persistence model requires:
+
+- Finite creation, activity, and expiration timestamps.
+- Absolute expiration after session creation.
+- Recorded activity equal to or later than creation.
+- Recorded activity before absolute expiration.
+- Revocation equal to or later than creation,
+  when present.
+
+Absolute expiration and inactivity policies
+shall be evaluated by the authentication service.
+
+Session validity cannot be determined solely
+by declarative row constraints.
+
+#### 17.8.7. Indexes
+
+| Index | Column | Purpose |
+|---|---|---|
+| ix_user_sessions_user_id | user_id | User session lookup and dependent deletion. |
+| ix_user_sessions_expires_at | expires_at | Expired session maintenance. |
+
+The unique token_hash constraint provides
+the index used for authentication token lookup.
+
+An additional duplicate token_hash index
+is not required.
+
+#### 17.8.8. Session Security
+
+Raw session tokens shall never be persisted.
+
+Authentication session lookups shall use the
+SHA-256 token hash.
+
+Session activity updates shall be conditional
+and shall not reactivate expired or revoked
+sessions.
+
+Revocation shall remain authoritative in
+PostgreSQL.
+
+Authentication state shall remain independent
+of academic mutation transactions.
+
+#### 17.8.9. Session Retention
+
+Expired and revoked sessions may be removed
+after the configured retention period.
+
+The initial retention period is seven days.
+
+For a revoked session, retention begins at
+its revocation timestamp.
+
+For an otherwise expired session, retention
+begins at its effective expiration timestamp.
+
+The effective expiration is determined by
+the earlier of absolute expiration and the
+configured inactivity expiration.
+
+Maintenance shall not delete currently valid
+authentication sessions.
+
+#### 17.8.10. Normalization
+
+The identified candidate keys are:
+
+- {id}
+- {token_hash}
+
+The principal functional dependencies are:
+
+    id -> user_id, token_hash, created_at,
+          last_seen_at, expires_at, revoked_at
+
+    token_hash -> id
+
+Under the identified functional dependencies,
+the relation satisfies BCNF.
+
+This analysis assumes that session expiration
+policies are configurable and do not establish
+additional fixed dependencies between individual
+session timestamp attributes.
+
+User profile and password information shall
+remain stored in the users relation.
+
+#### 17.8.11. Authentication Model Diagram
+
+![Authentication Persistence Model](../diagrams/database/authentication-model.svg)
+
+[PlantUML source](../diagrams/database/authentication-model.puml)
+
+#### 17.8.12. Extended Physical Model Summary
+
+| Element | Academic Domain | Technical Extension | Total |
+|---|---:|---:|---:|
+| Tables | 5 | 1 | 6 |
+| Attributes | 45 | 7 | 52 |
+| Primary keys | 5 | 1 | 6 |
+| Foreign keys | 4 | 1 | 5 |
+| Alternate unique keys | 1 | 1 | 2 |
+| Named CHECK constraints | 18 | 2 | 20 |
+| Explicit secondary indexes | 7 | 2 | 9 |
+| Trigger functions | 1 | 0 | 1 |
+| Update triggers | 5 | 0 | 5 |
+
+The academic domain remains unchanged.
+
+The extended physical schema includes both
+academic and authentication persistence.
+
+The technical extension is included in version
+1.1 of the PostgreSQL reference schema.
+
+#### 17.8.13. Implementation Boundary
+
+The authentication persistence model shall
+be introduced through SQLAlchemy models
+and Alembic migrations.
+
+Token generation, password verification,
+session validation, cookie management,
+CSRF protection, and authorization remain
+application responsibilities.
+
+The reference SQL schema does not independently
+implement complete authentication behavior.
 
 ## 18. Database Design Traceability
 
@@ -2215,6 +2460,52 @@ Database object names and specification identifiers
 shall remain consistent throughout the development
 lifecycle.
 
+### 18.14. Authentication Persistence Traceability
+
+| Specification | Persistence Contribution |
+|---|---|
+| FR-002 | Session creation after successful authentication. |
+| FR-003 | Persistent current-session revocation. |
+| FR-006 | Session lookup and validity verification. |
+| FR-007 | Authenticated identity used for resource authorization. |
+| NFR-001 | Separation of password hashes and session token hashes. |
+| NFR-002 | Persistent session expiration and revocation metadata. |
+| NFR-003 | Authenticated user association through user_id. |
+| NFR-007 | Session keys, uniqueness, and temporal constraints. |
+| NFR-008 | Transactional session creation and revocation. |
+| NFR-010 | Session persistence across ordinary backend restarts. |
+| BR-003 to BR-005 | Authentication and ownership verification context. |
+| UC-002 | Authentication session creation. |
+| UC-003 | Authentication session revocation. |
+
+### 18.15. Authentication Persistence Verification
+
+| ID | Scenario | Expected Result |
+|---|---|---|
+| DB-TC-029 | Create a session for an existing user | Session is persisted successfully. |
+| DB-TC-030 | Create a session for a nonexistent user | Foreign key rejects operation. |
+| DB-TC-031 | Store an invalid token hash representation | CHECK rejects operation. |
+| DB-TC-032 | Store a duplicate token hash | Unique constraint rejects operation. |
+| DB-TC-033 | Set expiration before session creation | CHECK rejects operation. |
+| DB-TC-034 | Set activity at or after absolute expiration | CHECK rejects operation. |
+| DB-TC-035 | Revoke a valid session | Revocation timestamp is persisted. |
+| DB-TC-036 | Validate a revoked session | Authentication service rejects access. |
+| DB-TC-037 | Update activity concurrently | Recorded activity remains consistent and non-regressive. |
+| DB-TC-038 | Delete a user without academic deletion restrictions | Associated sessions are removed through CASCADE. |
+| DB-TC-039 | Restart the application with valid sessions | Authentication persistence remains available. |
+| DB-TC-040 | Remove sessions after the configured retention period | Eligible invalid sessions are deleted without affecting valid sessions. |
+
+The authentication persistence scenarios supplement
+the original twenty-eight academic database
+verification scenarios.
+
+Session validity and retention scenarios require
+application-level verification in addition to
+database integration testing.
+
+These scenarios are planned and have not yet
+been executed.
+
 ## 19. Related Documentation
 
 - [Project Overview](../planning/project-overview.md)
@@ -2240,55 +2531,57 @@ lifecycle.
 
 ## 20. Document Status
 
-This document establishes the initial complete academic
-database design specification of UniTrack.
+This document establishes the initial database
+design specification of UniTrack, including
+the academic domain and authentication persistence.
 
-The specification includes:
+The academic domain specification includes:
 
-- Five domain entities.
-- Four entity relationships.
-- Conceptual entity-relationship model.
-- Logical relational model.
-- Normalization analysis.
-- PostgreSQL physical data model.
+- Five conceptual entities.
+- Four academic entity relationships.
+- Five normalized academic relations.
+- Forty-five academic attributes.
+- Conceptual, logical, and physical data models.
 - Physical data dictionary.
-- Primary and foreign key definitions.
-- Unique and CHECK constraints.
-- Referential deletion policies.
-- Secondary indexing strategy.
-- Transaction isolation and locking protocols.
-- Academic consistency enforcement mechanisms.
-- Lifecycle timestamp management.
-- Reference SQL schema.
-- Functional requirement and business rule traceability.
-- Preliminary physical verification scenarios.
+- Integrity constraints and referential policies.
+- Secondary indexes.
+- Academic transaction and locking protocols.
+- Functional and business rule traceability.
 
-The relational model satisfies at least Third Normal Form
-and satisfies BCNF under the identified functional
-dependencies and domain assumptions.
+The technical authentication extension includes:
 
-The physical design preserves the approved academic
-domain model and MVP boundaries.
+- One authentication persistence relation.
+- Seven additional attributes.
+- One additional foreign key relationship.
+- Session token hash uniqueness.
+- Session temporal integrity constraints.
+- Session lookup and maintenance indexes.
+- Authentication persistence traceability.
 
-Technical persistence structures required by
-authentication and infrastructure may be introduced
-during subsequent architectural design.
+The complete reference physical schema includes
+six tables and fifty-two attributes.
 
-Database implementation shall be performed using
-SQLAlchemy models and versioned Alembic migrations.
+The proposed relations satisfy at least Third
+Normal Form and satisfy BCNF under their
+identified functional dependencies and assumptions.
 
-The proposed schema, transaction protocols, and
-integrity mechanisms remain subject to implementation
-verification and automated testing.
+Database schema implementation shall use
+SQLAlchemy and versioned Alembic migrations.
 
-**Conceptual design status:** Initial specification complete.
+The proposed database constraints, authentication
+persistence, and application transaction protocols
+remain subject to implementation verification.
 
-**Logical design status:** Initial specification complete.
+**Conceptual academic design:** Initial specification complete.
 
-**Physical design status:** Initial specification complete.
+**Logical academic design:** Initial specification complete.
 
-**Database implementation status:** Not started.
+**Physical database design:** Initial specification complete.
 
-**Database verification status:** Pending.
+**Authentication persistence design:** Initial specification complete.
+
+**Database implementation:** Not started.
+
+**Database verification:** Pending.
 
 **Project phase:** Phase 0 - Planning and Design.

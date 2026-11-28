@@ -1,0 +1,98 @@
+
+@startuml
+
+title UniTrack - Frontend Component Architecture
+
+top to bottom direction
+
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam packageStyle rectangle
+
+rectangle "React Single Page Application" {
+
+    component "Application Router" as ROUTER
+    component "Application Providers" as PROVIDERS
+
+    package "Layouts" {
+        component "Public Layout" as PUBLIC
+        component "Protected App Layout" as PRIVATE
+    }
+
+    package "Features" {
+        component "Authentication" as AUTH
+        component "Profile" as PROFILE
+        component "Academic Periods" as PERIODS
+        component "Courses" as COURSES
+        component "Assessments" as ASSESSMENTS
+        component "Performance" as PERFORMANCE
+        component "Calendar" as CALENDAR
+        component "Dashboard" as DASHBOARD
+    }
+
+    package "Shared Presentation" {
+        component "UI Components" as UI
+        component "Forms and Validation" as FORMS
+        component "Feedback Components" as FEEDBACK
+    }
+
+    package "Application Data" {
+        component "TanStack Query" as QUERY
+        component "React Local State" as STATE
+        component "HTTP API Client" as CLIENT
+    }
+}
+
+component "FastAPI REST API" as API
+
+ROUTER --> PUBLIC
+ROUTER --> PRIVATE
+PROVIDERS --> QUERY
+
+PUBLIC --> AUTH
+
+PRIVATE --> PROFILE
+PRIVATE --> PERIODS
+PRIVATE --> COURSES
+PRIVATE --> ASSESSMENTS
+PRIVATE --> PERFORMANCE
+PRIVATE --> CALENDAR
+PRIVATE --> DASHBOARD
+
+AUTH --> QUERY
+PROFILE --> QUERY
+PERIODS --> QUERY
+COURSES --> QUERY
+ASSESSMENTS --> QUERY
+PERFORMANCE --> QUERY
+CALENDAR --> QUERY
+DASHBOARD --> QUERY
+
+AUTH --> FORMS
+PERIODS --> FORMS
+COURSES --> FORMS
+ASSESSMENTS --> FORMS
+
+FORMS --> UI
+FORMS --> FEEDBACK
+PRIVATE --> UI
+PRIVATE --> STATE
+
+QUERY --> CLIENT
+CLIENT --> API : HTTP / JSON
+
+note right of QUERY
+    Server state and cache.
+
+    Private cache is cleared
+    when authentication changes.
+end note
+
+note right of CLIENT
+    Same-origin requests.
+    Session cookies.
+    CSRF protection.
+    Controlled API errors.
+end note
+
+@enduml

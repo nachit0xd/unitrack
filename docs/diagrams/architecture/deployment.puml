@@ -1,0 +1,82 @@
+
+@startuml
+
+title UniTrack - Deployment Architecture
+
+top to bottom direction
+
+skinparam shadowing false
+
+node "Developer Workstation" as WORKSTATION {
+
+    artifact "Development Browser" as DEV_BROWSER
+
+    node "Docker Compose - Development" as DEV {
+
+        node "frontend container" {
+            artifact "Vite Dev Server\nPort 5173" as VITE
+        }
+
+        node "backend container" {
+            artifact "FastAPI + Uvicorn\nPort 8000" as DEV_API
+        }
+
+        node "db container" {
+            database "PostgreSQL\nPort 5432" as DEV_DB
+        }
+
+        storage "postgres_data" as DEV_VOLUME
+    }
+}
+
+DEV_BROWSER --> VITE : HTTP localhost:5173
+VITE --> DEV_API : Internal API proxy
+DEV_API --> DEV_DB : Internal SQL connection
+DEV_DB --> DEV_VOLUME : Persistent storage
+
+node "Public Client Device" {
+    artifact "Production Browser" as PROD_BROWSER
+}
+
+cloud "Production Environment" {
+
+    node "Public HTTPS Entry Point" as ENTRY {
+
+        artifact "Nginx / Reverse Proxy" as NGINX
+        artifact "Compiled React Assets" as STATIC
+    }
+
+    node "Private Application Network" {
+
+        node "backend service" {
+            artifact "FastAPI Application" as PROD_API
+        }
+
+        node "database service" {
+            database "PostgreSQL" as PROD_DB
+        }
+
+        storage "Persistent Database Storage" as PROD_VOLUME
+    }
+}
+
+PROD_BROWSER --> NGINX : HTTPS
+NGINX --> STATIC : Serve SPA
+NGINX --> PROD_API : Forward /api/*
+PROD_API --> PROD_DB : Private SQL connection
+PROD_DB --> PROD_VOLUME
+
+note bottom of DEV
+    Development services support
+    local code iteration.
+
+    API and database ports need not
+    be publicly exposed.
+end note
+
+note bottom of ENTRY
+    TLS may terminate at Nginx
+    or trusted upstream infrastructure.
+end note
+
+@enduml

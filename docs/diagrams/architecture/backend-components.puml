@@ -1,0 +1,102 @@
+
+@startuml
+
+title UniTrack - Backend Component Architecture
+
+top to bottom direction
+
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam packageStyle rectangle
+
+package "FastAPI Backend" {
+
+    package "API Layer" {
+        component "API Router" as ROUTER
+        component "Pydantic Schemas" as SCHEMAS
+        component "Authentication Dependencies" as AUTH_DEP
+    }
+
+    package "Application Services" {
+        component "User Management\nMOD-001" as USERS
+        component "Academic Management\nMOD-002" as ACADEMIC
+        component "Assessment Management\nMOD-003" as ASSESSMENTS
+        component "Performance Analysis\nMOD-004" as PERFORMANCE
+        component "Academic Calendar\nMOD-005" as CALENDAR
+        component "Academic Dashboard\nMOD-006" as DASHBOARD
+    }
+
+    package "Domain Layer" {
+        component "Academic Calculations" as CALCULATIONS
+        component "Domain Types and Rules" as RULES
+    }
+
+    package "Persistence Layer" {
+        component "Repositories" as REPOSITORIES
+        component "ORM Models" as MODELS
+        component "Session Factory" as SESSION
+        component "SQLAlchemy Engine" as ENGINE
+    }
+
+    package "Shared Infrastructure" {
+        component "Configuration" as CONFIG
+        component "Security Primitives" as SECURITY
+        component "Exception Handling" as ERRORS
+        component "Operational Logging" as LOGGING
+    }
+}
+
+database "PostgreSQL" as DB
+
+ROUTER --> SCHEMAS
+ROUTER --> AUTH_DEP
+
+ROUTER --> USERS
+ROUTER --> ACADEMIC
+ROUTER --> ASSESSMENTS
+ROUTER --> PERFORMANCE
+ROUTER --> CALENDAR
+ROUTER --> DASHBOARD
+
+AUTH_DEP --> USERS
+
+USERS --> SECURITY
+USERS --> REPOSITORIES
+
+ACADEMIC --> RULES
+ACADEMIC --> REPOSITORIES
+
+ASSESSMENTS --> RULES
+ASSESSMENTS --> REPOSITORIES
+
+PERFORMANCE --> CALCULATIONS
+PERFORMANCE --> REPOSITORIES
+
+CALCULATIONS --> RULES
+
+CALENDAR --> REPOSITORIES
+
+DASHBOARD --> PERFORMANCE
+DASHBOARD --> REPOSITORIES
+
+REPOSITORIES --> MODELS
+REPOSITORIES --> SESSION
+
+SESSION --> ENGINE
+ENGINE --> DB
+ENGINE --> CONFIG
+
+ROUTER --> ERRORS
+ROUTER --> LOGGING
+
+note bottom of REPOSITORIES
+    Repositories do not independently
+    commit application transactions.
+end note
+
+note right of CALCULATIONS
+    No FastAPI or SQLAlchemy
+    dependencies.
+end note
+
+@enduml

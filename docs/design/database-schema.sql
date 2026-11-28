@@ -2,7 +2,7 @@
 
 -- UniTrack - PostgreSQL Reference Database Schema
 
--- Version: 1.0
+-- Version: 1.1
 -- Phase: Phase 0 - Planning and Design
 --
 -- This file documents the proposed physical database model.
@@ -338,8 +338,73 @@ EXECUTE FUNCTION set_updated_at();
 -- services using the validation and transaction protocols
 -- specified in database-design.md.
 --
--- Authentication session persistence, database roles,
--- permissions, and deployment configuration will be defined
--- during subsequent architecture and implementation phases.
+-- Authentication session persistence is defined
+-- in the user_sessions technical relation.
+--
+-- Session expiration, inactivity checks, revocation,
+-- secure cookie handling, and token generation
+-- are application service responsibilities.
+--
+-- Database roles, permissions, and deployment
+-- configuration remain pending implementation.
+
+-- 10. AUTHENTICATION SESSION PERSISTENCE
+
+CREATE TABLE user_sessions (
+    id UUID NOT NULL DEFAULT gen_random_uuid(),
+    user_id UUID NOT NULL,
+    token_hash VARCHAR(64) NOT NULL,
+
+    created_at TIMESTAMPTZ NOT NULL
+        DEFAULT CURRENT_TIMESTAMP,
+
+    last_seen_at TIMESTAMPTZ NOT NULL
+        DEFAULT CURRENT_TIMESTAMP,
+
+    expires_at TIMESTAMPTZ NOT NULL,
+    revoked_at TIMESTAMPTZ,
+
+    CONSTRAINT pk_user_sessions
+        PRIMARY KEY (id),
+
+    CONSTRAINT fk_user_sessions_users
+        FOREIGN KEY (user_id)
+        REFERENCES users (id)
+        ON DELETE CASCADE
+        ON UPDATE RESTRICT,
+
+    CONSTRAINT uq_user_sessions_token_hash
+        UNIQUE (token_hash),
+
+    CONSTRAINT ck_user_sessions_token_hash
+        CHECK (token_hash ~ '^[0-9a-f]{64}$'),
+
+    CONSTRAINT ck_user_sessions_temporal
+        CHECK (
+            isfinite(created_at)
+            AND isfinite(last_seen_at)
+            AND isfinite(expires_at)
+            AND expires_at > created_at
+            AND last_seen_at >= created_at
+            AND last_seen_at < expires_at
+            AND (
+                revoked_at IS NULL
+                OR (
+                    isfinite(revoked_at)
+                    AND revoked_at >= created_at
+                )
+            )
+        )
+);
+
+-- Session lookup by user.
+
+CREATE INDEX ix_user_sessions_user_id
+ON user_sessions (user_id);
+
+-- Expired session maintenance.
+
+CREATE INDEX ix_user_sessions_expires_at
+ON user_sessions (expires_at);
 
 COMMIT;

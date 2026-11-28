@@ -1,7 +1,7 @@
 
 @startuml
 
-title UniTrack - PostgreSQL Physical Data Model
+title UniTrack - PostgreSQL Academic Physical Data Model
 
 top to bottom direction
 
