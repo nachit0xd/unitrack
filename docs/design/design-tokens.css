@@ -1,0 +1,213 @@
+
+/* ========================================================
+   UniTrack - Design Tokens Reference
+   Version: 1.0
+   Phase: Phase 0 - Planning and Design
+   Theme: Light
+   ======================================================== */
+
+:root {
+    /* ----------------------------------------------------
+       1. Brand colors
+       ---------------------------------------------------- */
+
+    --color-primary: #2563EB;
+    --color-primary-hover: #1D4ED8;
+    --color-primary-active: #1E40AF;
+    --color-primary-subtle: #EFF6FF;
+    --color-on-primary: #FFFFFF;
+
+    /* ----------------------------------------------------
+       2. Surfaces
+       ---------------------------------------------------- */
+
+    --color-background: #F8FAFC;
+    --color-surface: #FFFFFF;
+    --color-surface-muted: #F1F5F9;
+    --color-navigation: #0F172A;
+    --color-navigation-hover: #1E293B;
+    --color-navigation-text: #CBD5E1;
+    --color-navigation-text-muted: #94A3B8;
+
+    /* ----------------------------------------------------
+       3. Text
+       ---------------------------------------------------- */
+
+    --color-text: #0F172A;
+    --color-text-secondary: #475569;
+    --color-text-muted: #64748B;
+    --color-text-inverse: #FFFFFF;
+
+    /* ----------------------------------------------------
+       4. Borders and focus
+       ---------------------------------------------------- */
+
+    --color-border: #E2E8F0;
+    --color-border-control: #64748B;
+    --color-border-strong: #94A3B8;
+    --color-focus: #2563EB;
+    --color-focus-inverse: #93C5FD;
+
+    /* ----------------------------------------------------
+       5. Semantic colors
+       ---------------------------------------------------- */
+
+    --color-success: #15803D;
+    --color-success-subtle: #F0FDF4;
+
+    --color-warning: #92400E;
+    --color-warning-subtle: #FFFBEB;
+
+    --color-danger: #B91C1C;
+    --color-danger-hover: #991B1B;
+    --color-danger-subtle: #FEF2F2;
+
+    --color-info: #1D4ED8;
+    --color-info-subtle: #EFF6FF;
+
+    --color-disabled: #E2E8F0;
+    --color-disabled-text: #64748B;
+
+    /* ----------------------------------------------------
+       6. Academic visualization
+       ---------------------------------------------------- */
+
+    --color-weight-graded: #2563EB;
+    --color-weight-ungraded: #94A3B8;
+    --color-weight-unallocated: #E2E8F0;
+
+    /* ----------------------------------------------------
+       7. Typography
+       ---------------------------------------------------- */
+
+    --font-family-base:
+        "Inter",
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+
+    --font-size-xs: 0.75rem;
+    --font-size-sm: 0.875rem;
+    --font-size-base: 1rem;
+    --font-size-lg: 1.125rem;
+    --font-size-xl: 1.375rem;
+    --font-size-2xl: 1.75rem;
+    --font-size-3xl: 2rem;
+
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+    --line-height-display: 1.25;
+    --line-height-heading-1: 1.3;
+    --line-height-heading-2: 1.35;
+    --line-height-heading-3: 1.4;
+    --line-height-body: 1.5;
+
+    /* ----------------------------------------------------
+       8. Spacing scale
+       ---------------------------------------------------- */
+
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-10: 2.5rem;
+    --space-12: 3rem;
+    --space-16: 4rem;
+
+    /* ----------------------------------------------------
+       9. Border radius
+       ---------------------------------------------------- */
+
+    --radius-sm: 6px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+    --radius-full: 9999px;
+
+    /* ----------------------------------------------------
+       10. Elevation
+       ---------------------------------------------------- */
+
+    --shadow-sm:
+        0 1px 2px rgb(15 23 42 / 0.06);
+
+    --shadow-md:
+        0 4px 12px rgb(15 23 42 / 0.10);
+
+    --shadow-lg:
+        0 12px 32px rgb(15 23 42 / 0.16);
+
+    --color-overlay: rgb(15 23 42 / 0.48);
+
+    /* ----------------------------------------------------
+       11. Layout dimensions
+       ---------------------------------------------------- */
+
+    --sidebar-width: 248px;
+    --sidebar-compact-width: 72px;
+    --topbar-height: 64px;
+    --content-max-width: 1440px;
+
+    --control-min-height: 44px;
+    --auth-form-max-width: 440px;
+
+    --dialog-width-sm: 420px;
+    --dialog-width-md: 560px;
+    --dialog-width-lg: 720px;
+
+    --page-padding: var(--space-8);
+
+    /* ----------------------------------------------------
+       12. Layer ordering
+       ---------------------------------------------------- */
+
+    --z-base: 0;
+    --z-sticky: 10;
+    --z-navigation: 20;
+    --z-overlay: 40;
+    --z-dialog: 50;
+    --z-toast: 60;
+
+    /* ----------------------------------------------------
+       13. Motion
+       ---------------------------------------------------- */
+
+    --duration-fast: 120ms;
+    --duration-normal: 180ms;
+    --duration-slow: 240ms;
+
+    --easing-standard: ease-in-out;
+}
+
+/* Tablet and smaller desktop layouts. */
+
+@media (max-width: 1023px) {
+    :root {
+        --page-padding: var(--space-6);
+    }
+}
+
+/* Mobile layouts. */
+
+@media (max-width: 767px) {
+    :root {
+        --page-padding: var(--space-4);
+    }
+}
+
+/* Respect reduced-motion preferences. */
+
+@media (prefers-reduced-motion: reduce) {
+    :root {
+        --duration-fast: 0ms;
+        --duration-normal: 0ms;
+        --duration-slow: 0ms;
+    }
+}

@@ -1,0 +1,76 @@
+
+@startuml
+
+title UniTrack - Information Architecture and Navigation
+
+top to bottom direction
+
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam packageStyle rectangle
+
+package "Public Area" {
+
+    rectangle "Landing Page\nUI-001" as LANDING
+
+    rectangle "Login Page\nUI-002" as LOGIN
+
+    rectangle "Registration Page\nUI-003" as REGISTER
+}
+
+package "Authenticated Application" {
+
+    rectangle "Protected App Layout" as LAYOUT
+
+    rectangle "Academic Dashboard\nUI-004" as DASHBOARD
+
+    rectangle "Academic Periods\nUI-005" as PERIODS
+
+    rectangle "Course Collection\nUI-006" as COURSES
+
+    rectangle "Course Details\nUI-007" as DETAILS
+
+    rectangle "Academic Calendar\nUI-008" as CALENDAR
+
+    rectangle "User Profile\nUI-009\nShould" as PROFILE
+}
+
+rectangle "Not Found Page\nUI-010" as NOT_FOUND
+
+LANDING --> LOGIN
+LANDING --> REGISTER
+
+LOGIN --> REGISTER : Create account
+REGISTER --> LOGIN : Registration successful
+
+LOGIN --> LAYOUT : Valid authentication
+
+LAYOUT --> DASHBOARD
+LAYOUT --> PERIODS
+LAYOUT --> CALENDAR
+LAYOUT --> PROFILE
+
+LAYOUT --> COURSES : Active period shortcut
+
+PERIODS --> COURSES : Select period
+COURSES --> DETAILS : Select course
+
+DASHBOARD --> DETAILS : Course summary
+CALENDAR --> DETAILS : Assessment details
+
+LAYOUT ..> LOGIN : Invalid session
+LAYOUT ..> LOGIN : Logout
+
+note right of COURSES
+    The viewed period does not
+    automatically become active.
+end note
+
+note right of NOT_FOUND
+    Displayed for unmatched routes.
+
+    Recovery destination depends
+    on authentication state.
+end note
+
+@enduml

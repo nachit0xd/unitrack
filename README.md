@@ -136,6 +136,9 @@ maintained in the `docs/` directory.
 
 - [System Diagrams](docs/diagrams/)
 - [User Interface Wireframes](docs/wireframes/)
+- [User Interface and Experience Design](docs/design/ui-design.md)
+- [Design System](docs/design/design-system.md)
+- [Design Tokens Reference](docs/design/design-tokens.css)
 
 Documentation will be progressively completed and updated
 throughout the development lifecycle.

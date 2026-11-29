@@ -1,0 +1,131 @@
+
+@startuml
+
+title UniTrack - Academic User Flow
+
+skinparam shadowing false
+
+start
+
+:Open UniTrack;
+
+if (Valid authentication session?) then (Yes)
+
+    :Display academic dashboard;
+
+else (No)
+
+    :Display public authentication context;
+
+    if (Existing account?) then (Yes)
+
+        :Enter login credentials;
+
+    else (No)
+
+        :Register account;
+        :Enter login credentials;
+
+    endif
+
+    :Authenticate user;
+
+    if (Authentication successful?) then (Yes)
+
+        :Display academic dashboard;
+
+    else (No)
+
+        :Display authentication feedback;
+        :Remain in login context;
+
+        stop
+
+    endif
+
+endif
+
+if (Active academic period exists?) then (Yes)
+
+    :Display active period summary;
+
+else (No)
+
+    :Display empty dashboard state;
+
+    :Open academic periods;
+
+    if (Existing periods available?) then (Yes)
+
+        :Select existing period;
+
+    else (No)
+
+        :Create academic period;
+
+    endif
+
+    :Activate selected period;
+
+endif
+
+:Open course collection;
+
+if (Courses available?) then (Yes)
+
+    :Select course;
+
+else (No)
+
+    :Create course;
+    :Open newly created course;
+
+endif
+
+:Display course details;
+
+repeat
+
+    :Select academic operation;
+
+    switch (Operation)
+
+    case (Create assessment)
+        :Enter assessment information;
+
+    case (Manage grade)
+        :Enter or clear grade;
+
+    case (Schedule assessment)
+        :Enter scheduling information;
+
+    case (View performance)
+        :Retrieve academic indicators;
+
+    endswitch
+
+    if (Mutation requested?) then (Yes)
+
+        :Submit request;
+
+        if (Operation successful?) then (Yes)
+
+            :Refresh affected academic information;
+
+        else (No)
+
+            :Display controlled error feedback;
+
+        endif
+
+    endif
+
+repeat while (Continue managing course?) is (Yes)
+
+-> No;
+
+:Return to academic navigation;
+
+stop
+
+@enduml

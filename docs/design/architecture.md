@@ -7,7 +7,7 @@
 |---|---|
 | Project | UniTrack |
 | Document | Software Architecture Specification |
-| Version | 1.1 |
+| Version | 1.2 |
 | Status | Initial Architecture and API-Aligned Specification |
 | Project Phase | Phase 0 - Planning and Design |
 | Architectural Style | Client-Server / Modular Monolith |
@@ -189,6 +189,7 @@ of FastAPI and SQLAlchemy.
 | React Testing Library | Component and interaction testing. |
 | ESLint | Static code analysis. |
 | Prettier | Code formatting. |
+| Lucide React | Consistent application iconography. |
 
 ### 4.3. Infrastructure
 
@@ -1774,6 +1775,8 @@ subject to subsequent implementation decisions.
 - [Database Design](database-design.md)
 - [PostgreSQL Reference Schema](database-schema.sql)
 - [REST API Design](api-design.md)
+- [User Interface and Experience Design](ui-design.md)
+- [Design System](design-system.md)
 
 ### References
 

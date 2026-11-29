@@ -2013,6 +2013,8 @@ and automated behavioral verification.
 - [Software Architecture](architecture.md)
 - [OpenAPI Reference Contract](openapi.yaml)
 - [OpenAPI Generator](../tools/generate_openapi.py)
+- [User Interface and Experience Design](ui-design.md)
+- [Design System](design-system.md)
 
 ### References
 
