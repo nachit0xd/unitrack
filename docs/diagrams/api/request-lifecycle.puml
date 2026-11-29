@@ -1,0 +1,83 @@
+
+@startuml
+
+title UniTrack - Protected Mutation Request Lifecycle
+
+skinparam shadowing false
+
+actor Student
+participant "React SPA" as UI
+participant "API Router" as API
+participant "Security Dependencies" as SECURITY
+participant "Application Service" as SERVICE
+participant "Repository" as REPO
+database "PostgreSQL" as DB
+
+Student -> UI : Submit academic mutation
+
+UI -> API : HTTP request\nJSON + cookie + CSRF header
+
+API -> SECURITY : Validate request security
+
+alt Invalid origin or CSRF
+    SECURITY --> API : Security policy rejected
+    API --> UI : 403 Problem Details
+
+else Security policy satisfied
+
+    SECURITY -> DB : Validate persisted session
+    DB --> SECURITY : Session metadata
+
+    alt Invalid session
+        SECURITY --> API : Authentication required
+        API --> UI : 401 Problem Details
+
+    else Valid session
+
+        SECURITY --> API : Authenticated identity
+        API -> API : Validate request schema
+
+        alt Invalid input
+            API --> UI : 422 Problem Details
+
+        else Valid input
+
+            API -> SERVICE : Execute use case
+            SERVICE -> REPO : Resolve ownership and acquire locks
+            REPO -> DB : Authorized resource query
+
+            alt Resource unavailable
+                DB --> REPO : No authorized resource
+                REPO --> SERVICE : Resource unavailable
+                SERVICE --> API : Controlled domain error
+                API --> UI : 404 Problem Details
+
+            else Resource available
+
+                DB --> REPO : Current resource data
+                REPO --> SERVICE : Authorized state
+                SERVICE -> SERVICE : Validate business rules
+
+                alt Business conflict
+                    SERVICE -> DB : Rollback transaction
+                    SERVICE --> API : Domain conflict
+                    API --> UI : 409 Problem Details
+
+                else Operation valid
+
+                    SERVICE -> REPO : Persist mutation
+                    REPO -> DB : Execute SQL
+                    SERVICE -> DB : Commit transaction
+                    DB --> SERVICE : Commit confirmed
+                    SERVICE --> API : Response data
+                    API --> UI : 200 or 201 JSON
+                    UI -> UI : Invalidate affected queries
+                    UI --> Student : Display updated information
+
+                end
+            end
+        end
+    end
+end
+
+@enduml

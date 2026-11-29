@@ -7,8 +7,8 @@
 |---|---|
 | Project | UniTrack |
 | Document | Software Architecture Specification |
-| Version | 1.0 |
-| Status | Initial Architecture Specification |
+| Version | 1.1 |
+| Status | Initial Architecture and API-Aligned Specification |
 | Project Phase | Phase 0 - Planning and Design |
 | Architectural Style | Client-Server / Modular Monolith |
 
@@ -703,8 +703,15 @@ Academic indicators shall be obtained from the backend.
 The frontend shall not determine official academic
 status from rounded display values.
 
-Academic numeric serialization conventions shall be
-defined in the API Design document.
+Academic numeric values shall use decimal string
+representations in JSON requests and responses.
+
+The frontend shall normalize user input without
+replacing authoritative backend decimal validation
+or academic calculations.
+
+Detailed numeric representation conventions are
+defined in the REST API Design document.
 
 ### 9.8. Frontend Component Diagram
 
@@ -1150,20 +1157,27 @@ calendar results, and dashboard information.
 
 ### 13.4. Protected Resource Responses
 
-The provisional response policy is:
+The response policy established in the
+REST API Design specification is:
 
 | Condition | HTTP Status |
 |---|---|
 | Missing or invalid authentication | 401 |
 | Rejected request security policy | 403 |
 | Missing or inaccessible resource | 404 |
+| Business state conflict | 409 |
+| Request validation failure | 422 |
 
 A resource belonging to another user shall not
 be distinguishable from a nonexistent resource
 through ordinary resource access responses.
 
-Detailed error contracts shall be specified in
-the API Design document.
+Controlled error responses shall follow
+RFC 9457 Problem Details using stable
+application-specific error codes.
+
+Detailed response contracts are specified in
+the [REST API Design](api-design.md) document.
 
 ### 13.5. Editable Attribute Restrictions
 
@@ -1779,10 +1793,10 @@ subject to subsequent implementation decisions.
 
 ## 23. Document Status
 
-This document establishes the initial complete
+This document establishes the initial
 software architecture specification of UniTrack.
 
-The specification defines:
+The specification includes:
 
 - Client-server modular monolith architecture.
 - Backend responsibility layers.
@@ -1801,18 +1815,24 @@ The specification defines:
 - Twenty-four preliminary verification scenarios.
 - Functional and quality requirement traceability.
 
-The detailed REST API contract shall be completed
-during the next design activity.
+The architectural specification is complemented
+by the REST API Design document and the
+OpenAPI 3.1 reference contract.
 
-Exact dependency versions, environment configuration,
-database migrations, application implementation,
-and automated verification remain pending.
+The API specification defines thirty-seven
+planned operations supporting the established
+functional modules and use cases.
+
+Exact dependency versions, environment
+configuration, database migrations, application
+implementation, and automated verification
+remain pending.
 
 **Architecture design status:** Initial specification complete.
 
 **Authentication design status:** Initial specification complete.
 
-**REST API design status:** Pending detailed specification.
+**REST API design status:** Initial specification complete.
 
 **Implementation status:** Not started.
 

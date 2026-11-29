@@ -1,0 +1,62 @@
+
+@startuml
+
+title UniTrack - Conditional Resource Deletion
+
+skinparam shadowing false
+
+actor Student
+participant "React SPA" as UI
+participant "FastAPI Router" as API
+participant "Deletion Service" as SERVICE
+database "PostgreSQL" as DB
+
+Student -> UI : Request resource deletion
+UI -> API : GET resource/deletion-preview
+API -> SERVICE : Retrieve authorized preview
+SERVICE -> DB : Retrieve resource and dependencies
+DB --> SERVICE : Current deletion state
+SERVICE -> SERVICE : Generate strong fingerprint
+SERVICE --> API : Preview and fingerprint
+API --> UI : 200 JSON + ETag
+
+UI --> Student : Display confirmation dialog
+
+alt Student cancels
+    Student -> UI : Cancel
+    UI --> Student : No changes
+
+else Student confirms
+
+    Student -> UI : Confirm deletion
+    UI -> API : DELETE resource\nIf-Match + CSRF header
+
+    API -> SERVICE : Execute conditional deletion
+    SERVICE -> DB : Begin transaction and acquire locks
+    SERVICE -> DB : Retrieve current authorized state
+    DB --> SERVICE : Current deletion state
+    SERVICE -> SERVICE : Recalculate fingerprint
+
+    alt Confirmation missing
+        SERVICE -> DB : Rollback
+        SERVICE --> API : Confirmation required
+        API --> UI : 428 Problem Details
+
+    else Confirmation outdated
+        SERVICE -> DB : Rollback
+        SERVICE --> API : Precondition failed
+        API --> UI : 412 Problem Details
+        UI -> API : Request updated deletion preview
+
+    else Confirmation valid
+        SERVICE -> DB : Delete resource
+        SERVICE -> DB : Commit transaction
+        DB --> SERVICE : Commit confirmed
+        SERVICE --> API : Deletion completed
+        API --> UI : 204 No Content
+        UI -> UI : Invalidate affected queries
+        UI --> Student : Confirm deletion
+    end
+end
+
+@enduml
