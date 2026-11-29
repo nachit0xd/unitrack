@@ -1067,9 +1067,12 @@ A dedicated authentication state endpoint shall
 return the supported identity information for
 a valid session.
 
-The provisional endpoint is:
+The authentication state recovery endpoint is:
 
     GET /api/v1/auth/session
+
+This operation is identified as API-004 in the
+REST API Design specification.
 
 Authentication state recovery is a mandatory
 technical capability independent of optional

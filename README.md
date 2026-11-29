@@ -32,7 +32,7 @@ decisions about their academic performance.
 
 ## Planned Features
 
-The initial version of UniTrack will include:
+### Core MVP Features
 
 - User registration and authentication.
 - Academic period management.
@@ -42,7 +42,14 @@ The initial version of UniTrack will include:
 - Required grade estimation.
 - Academic performance dashboard.
 - Academic calendar.
+
+### Planned Optional Features
+
 - User profile management.
+- Custom course grading parameters.
+- Custom academic calendar events.
+- Academic credit registration.
+- Course color customization.
 
 ## Technology Stack
 
@@ -52,14 +59,22 @@ The initial version of UniTrack will include:
 - TypeScript
 - Vite
 - React Router
+- TanStack Query
+- React Hook Form
+- Zod
+- CSS Modules
+- Lucide React
 
 ### Backend
 
 - Python
 - FastAPI
 - Pydantic
+- Pydantic Settings
 - SQLAlchemy
+- Psycopg 3
 - Alembic
+- Argon2id
 
 ### Database
 
@@ -69,13 +84,26 @@ The initial version of UniTrack will include:
 
 - Docker
 - Docker Compose
+- Nginx
 - Git
 - GitHub
 - GitHub Actions
 
-### Testing
+### Testing and Code Quality
 
 - Pytest
+- HTTPX
+- Vitest
+- React Testing Library
+- Ruff
+- ESLint
+- Prettier
+
+### Design and Documentation
+
+- PlantUML
+- OpenAPI 3.1
+- Figma
 
 ## Architecture
 
@@ -131,6 +159,7 @@ maintained in the `docs/` directory.
 - [Database Design](docs/design/database-design.md)
 - [Software Architecture](docs/design/architecture.md)
 - [REST API Design](docs/design/api-design.md)
+- [OpenAPI Reference Contract](docs/design/openapi.yaml)
 
 ### Visual Documentation
 
