@@ -127,7 +127,9 @@ reproducible development environment.
 
 **Current phase: Planning and Design**
 
-UniTrack is currently in its initial planning stage. Requirements, architecture, database and API design, and UI/UX reference designs are complete. Development organization (Day 7) remains pending. Implementation has not started yet.
+The planning and design baseline is complete. The 53 implementation issues are organized in GitHub Projects, and the Phase 0 review tracks the remaining checks before MS-00 can close. Implementation has not started.
+
+See the [development board](https://github.com/users/nachit0xd/projects/1), which requires access to the private project, the [issue backlog](https://github.com/nachit0xd/unitrack/issues), and the [milestones](https://github.com/nachit0xd/unitrack/milestones).
 
 ## Development Roadmap
 
@@ -151,6 +153,8 @@ maintained in the `docs/` directory.
 - [Software Requirements](docs/planning/requirements.md)
 - [Business Rules](docs/planning/business-rules.md)
 - [Development Roadmap](docs/planning/roadmap.md)
+- [Development Workflow](docs/planning/development-workflow.md)
+- [Phase 0 Review](docs/planning/phase-0-review.md)
 
 ### Technical Design
 

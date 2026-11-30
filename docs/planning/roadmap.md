@@ -5,8 +5,8 @@
 | Field | Value |
 |---|---|
 | Project | UniTrack |
-| Version | 0.1 |
-| Status | Proposed implementation roadmap — Day 7 first half |
+| Version | 1.0 |
+| Status | Approved implementation roadmap |
 | Project Phase | Phase 0 - Planning and Design |
 | Delivery Model | Incremental solo development |
 
@@ -205,4 +205,4 @@ Use stable task IDs and record scope, dependency, estimate and acceptance change
 
 ## 12. Status
 
-Roadmap and preliminary task catalog complete for review. Estimates and delivery priorities are proposed. GitHub Projects, labels, milestones, issue creation, detailed issue acceptance criteria, final workflow and Phase 0 closeout remain pending. Implementation has not started.
+The approved roadmap defines the delivery priorities and preliminary estimates. The implementation tasks are tracked in the [issue backlog](https://github.com/nachit0xd/unitrack/issues) and the [development board](https://github.com/users/nachit0xd/projects/1). The [Phase 0 review](phase-0-review.md) records the remaining acceptance checks for MS-00. Implementation has not started.
