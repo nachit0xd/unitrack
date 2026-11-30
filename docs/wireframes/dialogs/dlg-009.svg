@@ -1,0 +1,32 @@
+<svg width="560" height="313" viewBox="0 0 560 313" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="0.5" width="559" height="312" rx="15.5" fill="white"/>
+<rect x="0.5" y="0.5" width="559" height="312" rx="15.5" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" font-weight="600" letter-spacing="0em"><tspan x="25" y="46.5">Eliminar per&#xed;odo acad&#xe9;mico</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="25" y="81.5909">Primer semestre 2027</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="25" y="116.318">1 per&#xed;odo &#xb7; 4 asignaturas &#xb7; 16 evaluaciones</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="25" y="149.591">Los eventos personalizados se conservan.</tspan></text>
+<path d="M25 177C25 172.582 28.5817 169 33 169H330C334.418 169 338 172.582 338 177V220C338 224.418 334.418 228 330 228H33C28.5817 228 25 224.418 25 220V177Z" fill="#FEF2F2"/>
+<path d="M57.5 198.5C57.5 202.642 54.1421 206 50 206C45.8579 206 42.5 202.642 42.5 198.5C42.5 194.358 45.8579 191 50 191C54.1421 191 57.5 194.358 57.5 198.5Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#B91C1C"/>
+<path d="M52.25 196.25L47.75 200.75" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#B91C1C"/>
+<path d="M47.75 196.25L52.25 200.75" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#B91C1C"/>
+<text fill="#B91C1C" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="67" y="203.591">Esta operaci&#xf3;n no se puede deshacer.</tspan></text>
+<g clip-path="url(#clip0_15_356)">
+<path d="M33 244.5H217C221.142 244.5 224.5 247.858 224.5 252V280C224.5 284.142 221.142 287.5 217 287.5H33C28.8579 287.5 25.5 284.142 25.5 280V252C25.5 247.858 28.8579 244.5 33 244.5Z" fill="white"/>
+<path d="M33 244.5H217C221.142 244.5 224.5 247.858 224.5 252V280C224.5 284.142 221.142 287.5 217 287.5H33C28.8579 287.5 25.5 284.142 25.5 280V252C25.5 247.858 28.8579 244.5 33 244.5Z" stroke="#64748B"/>
+<path d="M94.5 262L86.5 270" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#0F172A"/>
+<path d="M86.5 262L94.5 270" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#0F172A"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="106.5" y="271.091">Cancelar</tspan></text>
+<path d="M237 252C237 247.582 240.582 244 245 244H429C433.418 244 437 247.582 437 252V280C437 284.418 433.418 288 429 288H245C240.582 288 237 284.418 237 280V252Z" fill="#B91C1C"/>
+<path d="M276.667 265.333V269.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M279.333 265.333V269.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M282.667 262V271.333C282.667 271.687 282.526 272.026 282.276 272.276C282.026 272.526 281.687 272.667 281.333 272.667H274.667C274.313 272.667 273.974 272.526 273.724 272.276C273.474 272.026 273.333 271.687 273.333 271.333V262" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M272 262H284" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M275.333 262V260.667C275.333 260.313 275.474 259.974 275.724 259.724C275.974 259.474 276.313 259.333 276.667 259.333H279.333C279.687 259.333 280.026 259.474 280.276 259.724C280.526 259.974 280.667 260.313 280.667 260.667V262" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="294" y="271.091">Eliminar per&#xed;odo</tspan></text>
+</g>
+<defs>
+<clipPath id="clip0_15_356">
+<rect width="412" height="44" fill="white" transform="translate(25 244)"/>
+</clipPath>
+</defs>
+</svg>

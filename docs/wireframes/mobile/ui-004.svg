@@ -1,0 +1,61 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_14_72)">
+<rect width="390" height="844" fill="#F8FAFC"/>
+<rect width="390" height="64" fill="#0F172A"/>
+<path d="M20 25H36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M20 32H36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M20 39H36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="305" y="37.8182">UniTrack</tspan></text>
+<g clip-path="url(#clip1_14_72)">
+<g clip-path="url(#clip2_14_72)">
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="16" y="93.5909">Semestre 2027-1 &#xb7; Activo</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="16" y="140.182">Resumen acad&#xe9;mico</tspan></text>
+<path d="M28 163.5H304C310.351 163.5 315.5 168.649 315.5 175V300C315.5 306.351 310.351 311.5 304 311.5H28C21.6487 311.5 16.5 306.351 16.5 300V175C16.5 168.649 21.6487 163.5 28 163.5Z" fill="white"/>
+<path d="M28 163.5H304C310.351 163.5 315.5 168.649 315.5 175V300C315.5 306.351 310.351 311.5 304 311.5H28C21.6487 311.5 16.5 306.351 16.5 300V175C16.5 168.649 21.6487 163.5 28 163.5Z" stroke="#E2E8F0"/>
+<path d="M35.5 182.5V195.833C35.5 196.275 35.6756 196.699 35.9882 197.012C36.3007 197.324 36.7246 197.5 37.1667 197.5H50.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M48 194.167V187.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M43.8334 194.167V184.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M39.6666 194.167V191.667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="33" y="221.591">Asignaturas</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="32" font-weight="bold" letter-spacing="0em"><tspan x="33" y="264.136">4</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="33" y="291.864">Per&#xed;odo activo</tspan></text>
+<path d="M28 328.5H304C310.351 328.5 315.5 333.649 315.5 340V465C315.5 471.351 310.351 476.5 304 476.5H28C21.6487 476.5 16.5 471.351 16.5 465V340C16.5 333.649 21.6487 328.5 28 328.5Z" fill="white"/>
+<path d="M28 328.5H304C310.351 328.5 315.5 333.649 315.5 340V465C315.5 471.351 310.351 476.5 304 476.5H28C21.6487 476.5 16.5 471.351 16.5 465V340C16.5 333.649 21.6487 328.5 28 328.5Z" stroke="#E2E8F0"/>
+<path d="M35.5 347.5V360.833C35.5 361.275 35.6756 361.699 35.9882 362.012C36.3007 362.324 36.7246 362.5 37.1667 362.5H50.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M48 359.167V352.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M43.8334 359.167V349.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M39.6666 359.167V356.667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="33" y="386.591">Pr&#xf3;ximas evaluaciones</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="32" font-weight="bold" letter-spacing="0em"><tspan x="33" y="429.136">3</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="33" y="456.864">Programadas</tspan></text>
+<path d="M28 493.5H304C310.351 493.5 315.5 498.649 315.5 505V630C315.5 636.351 310.351 641.5 304 641.5H28C21.6487 641.5 16.5 636.351 16.5 630V505C16.5 498.649 21.6487 493.5 28 493.5Z" fill="white"/>
+<path d="M28 493.5H304C310.351 493.5 315.5 498.649 315.5 505V630C315.5 636.351 310.351 641.5 304 641.5H28C21.6487 641.5 16.5 636.351 16.5 630V505C16.5 498.649 21.6487 493.5 28 493.5Z" stroke="#E2E8F0"/>
+<path d="M35.5 512.5V525.833C35.5 526.275 35.6756 526.699 35.9882 527.012C36.3007 527.324 36.7246 527.5 37.1667 527.5H50.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M48 524.167V517.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M43.8334 524.167V514.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M39.6666 524.167V521.667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="33" y="551.591">Sin calificar</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="32" font-weight="bold" letter-spacing="0em"><tspan x="33" y="594.136">8</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="33" y="621.864">Evaluaciones registradas</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="18" font-weight="600" letter-spacing="0em"><tspan x="16" y="675.545">Rendimiento por asignatura</tspan></text>
+<rect x="16.5" y="696.5" width="357" height="81" rx="11.5" fill="white"/>
+<rect x="16.5" y="696.5" width="357" height="81" rx="11.5" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="33" y="728.318">Bases de Datos &#xb7; 5,18</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="33" y="757.591">55% calificado &#xb7; En progreso</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="18" font-weight="600" letter-spacing="0em"><tspan x="16" y="811.545">Pr&#xf3;ximas evaluaciones</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="16" y="845.591">15 ABR &#xb7; Certamen 1</tspan></text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_14_72">
+<rect width="390" height="844" fill="white"/>
+</clipPath>
+<clipPath id="clip1_14_72">
+<rect width="390" height="780" fill="white" transform="translate(0 64)"/>
+</clipPath>
+<clipPath id="clip2_14_72">
+<rect width="358" height="769" fill="white" transform="translate(16 80)"/>
+</clipPath>
+</defs>
+</svg>

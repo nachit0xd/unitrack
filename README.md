@@ -127,8 +127,7 @@ reproducible development environment.
 
 **Current phase: Planning and Design**
 
-UniTrack is currently in its initial planning stage.
-Implementation has not started yet.
+UniTrack is currently in its initial planning stage. Requirements, architecture, database and API design, and UI/UX reference designs are complete. Development organization (Day 7) remains pending. Implementation has not started yet.
 
 ## Development Roadmap
 
@@ -164,7 +163,8 @@ maintained in the `docs/` directory.
 ### Visual Documentation
 
 - [System Diagrams](docs/diagrams/)
-- [User Interface Wireframes](docs/wireframes/)
+- [User Interface Wireframes](docs/wireframes/README.md)
+- [Editable Figma Design](https://www.figma.com/design/wU7WkRQXZbT3h0VH9zTqit/UniTrack-%E2%80%94-UI-UX-Design)
 - [User Interface and Experience Design](docs/design/ui-design.md)
 - [Design System](docs/design/design-system.md)
 - [Design Tokens Reference](docs/design/design-tokens.css)

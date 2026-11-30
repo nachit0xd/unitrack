@@ -1,0 +1,11 @@
+<svg width="420" height="220" viewBox="0 0 420 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="0.5" width="419" height="219" rx="11.5" fill="white"/>
+<rect x="0.5" y="0.5" width="419" height="219" rx="11.5" stroke="#E2E8F0"/>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="25" y="36.8636">UIS-004</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" font-weight="600" letter-spacing="0em"><tspan x="25" y="73.5">Sin per&#xed;odo activo</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="25" y="104.591">Selecciona o crea un per&#xed;odo para continuar.</tspan></text>
+<path d="M33 120.5H217C221.142 120.5 224.5 123.858 224.5 128V156C224.5 160.142 221.142 163.5 217 163.5H33C28.8579 163.5 25.5 160.142 25.5 156V128C25.5 123.858 28.8579 120.5 33 120.5Z" fill="white"/>
+<path d="M33 120.5H217C221.142 120.5 224.5 123.858 224.5 128V156C224.5 160.142 221.142 163.5 217 163.5H33C28.8579 163.5 25.5 160.142 25.5 156V128C25.5 123.858 28.8579 120.5 33 120.5Z" stroke="#64748B"/>
+<path d="M75.5 146L79.5 142L75.5 138" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#0F172A"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="93.5" y="147.091">Ver per&#xed;odos</tspan></text>
+</svg>

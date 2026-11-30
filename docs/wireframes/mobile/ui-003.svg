@@ -1,0 +1,38 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_14_43)">
+<rect width="390" height="844" fill="#F8FAFC"/>
+<rect width="390" height="64" fill="white"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="18" font-weight="600" letter-spacing="0em"><tspan x="16" y="38.5455">UniTrack</tspan></text>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="317" y="37.8182">Acceso</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="16" y="107.182">Crear cuenta</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="16" y="143.591">Nombre</tspan></text>
+<path d="M24 155.5H308C312.142 155.5 315.5 158.858 315.5 163V191C315.5 195.142 312.142 198.5 308 198.5H24C19.8579 198.5 16.5 195.142 16.5 191V163C16.5 158.858 19.8579 155.5 24 155.5Z" fill="white"/>
+<path d="M24 155.5H308C312.142 155.5 315.5 158.858 315.5 163V191C315.5 195.142 312.142 198.5 308 198.5H24C19.8579 198.5 16.5 195.142 16.5 191V163C16.5 158.858 19.8579 155.5 24 155.5Z" stroke="#64748B"/>
+<text fill="#64748B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="29" y="182.091">Nombre completo</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="16" y="251.591">Correo electr&#xf3;nico</tspan></text>
+<path d="M24 263.5H308C312.142 263.5 315.5 266.858 315.5 271V299C315.5 303.142 312.142 306.5 308 306.5H24C19.8579 306.5 16.5 303.142 16.5 299V271C16.5 266.858 19.8579 263.5 24 263.5Z" fill="white"/>
+<path d="M24 263.5H308C312.142 263.5 315.5 266.858 315.5 271V299C315.5 303.142 312.142 306.5 308 306.5H24C19.8579 306.5 16.5 303.142 16.5 299V271C16.5 266.858 19.8579 263.5 24 263.5Z" stroke="#64748B"/>
+<text fill="#64748B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="29" y="290.091">estudiante@ejemplo.cl</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="16" y="359.591">Contrase&#xf1;a</tspan></text>
+<path d="M24 371.5H308C312.142 371.5 315.5 374.858 315.5 379V407C315.5 411.142 312.142 414.5 308 414.5H24C19.8579 414.5 16.5 411.142 16.5 407V379C16.5 374.858 19.8579 371.5 24 371.5Z" fill="white"/>
+<path d="M24 371.5H308C312.142 371.5 315.5 374.858 315.5 379V407C315.5 411.142 312.142 414.5 308 414.5H24C19.8579 414.5 16.5 411.142 16.5 407V379C16.5 374.858 19.8579 371.5 24 371.5Z" stroke="#64748B"/>
+<text fill="#64748B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="29" y="398.091">&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="16" y="434.864">Consulta los requisitos de contrase&#xf1;a.</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="16" y="467.591">Confirmar contrase&#xf1;a</tspan></text>
+<path d="M24 479.5H308C312.142 479.5 315.5 482.858 315.5 487V515C315.5 519.142 312.142 522.5 308 522.5H24C19.8579 522.5 16.5 519.142 16.5 515V487C16.5 482.858 19.8579 479.5 24 479.5Z" fill="white"/>
+<path d="M24 479.5H308C312.142 479.5 315.5 482.858 315.5 487V515C315.5 519.142 312.142 522.5 308 522.5H24C19.8579 522.5 16.5 519.142 16.5 515V487C16.5 482.858 19.8579 479.5 24 479.5Z" stroke="#64748B"/>
+<text fill="#64748B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="29" y="506.091">Repite tu contrase&#xf1;a</tspan></text>
+<path d="M16 570C16 565.582 19.5817 562 24 562H208C212.418 562 216 565.582 216 570V598C216 602.418 212.418 606 208 606H24C19.5817 606 16 602.418 16 598V570Z" fill="#2563EB"/>
+<path d="M70.6666 590V588.667C70.6666 587.959 70.3857 587.281 69.8856 586.781C69.3855 586.281 68.7072 586 68 586H64C63.2927 586 62.6145 586.281 62.1144 586.781C61.6143 587.281 61.3333 587.959 61.3333 588.667V590" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M68.6666 580.667C68.6666 582.139 67.4727 583.333 66 583.333C64.5272 583.333 63.3333 582.139 63.3333 580.667C63.3333 579.194 64.5272 578 66 578C67.4727 578 68.6666 579.194 68.6666 580.667Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M72.6667 581.333V585.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M74.6667 583.333H70.6667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="84" y="589.091">Crear cuenta</tspan></text>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="16" y="635.591">&#xbf;Ya tienes cuenta? Inicia sesi&#xf3;n</tspan></text>
+</g>
+<defs>
+<clipPath id="clip0_14_43">
+<rect width="390" height="844" fill="white"/>
+</clipPath>
+</defs>
+</svg>

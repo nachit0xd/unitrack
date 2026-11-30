@@ -1,0 +1,17 @@
+<svg width="1440" height="1024" viewBox="0 0 1440 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1440" height="1024" fill="#F8FAFC"/>
+<g clip-path="url(#clip0_13_533)">
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="64" font-weight="bold" letter-spacing="0em"><tspan x="593.5" y="401.773">404</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="510" y="468.182">P&#xe1;gina no encontrada</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="510.5" y="514.318">La p&#xe1;gina solicitada no est&#xe1; disponible.</tspan></text>
+<path d="M559 550C559 545.582 562.582 542 567 542H751C755.418 542 759 545.582 759 550V578C759 582.418 755.418 586 751 586H567C562.582 586 559 582.418 559 578V550Z" fill="#2563EB"/>
+<path d="M606 568.667L601.333 564L606 559.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M610.667 564H601.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="622" y="569.091">Volver al inicio</tspan></text>
+</g>
+<defs>
+<clipPath id="clip0_13_533">
+<rect width="298" height="246" fill="white" transform="translate(510 340)"/>
+</clipPath>
+</defs>
+</svg>

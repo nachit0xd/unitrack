@@ -1,0 +1,31 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_14_307)">
+<rect width="390" height="844" fill="#F8FAFC"/>
+<rect width="390" height="64" fill="#0F172A"/>
+<path d="M20 25H36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M20 32H36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M20 39H36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="305" y="37.8182">UniTrack</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="16" y="107.182">Mi perfil</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="16" y="143.591">Nombre</tspan></text>
+<path d="M24 155.5H308C312.142 155.5 315.5 158.858 315.5 163V191C315.5 195.142 312.142 198.5 308 198.5H24C19.8579 198.5 16.5 195.142 16.5 191V163C16.5 158.858 19.8579 155.5 24 155.5Z" fill="white"/>
+<path d="M24 155.5H308C312.142 155.5 315.5 158.858 315.5 163V191C315.5 195.142 312.142 198.5 308 198.5H24C19.8579 198.5 16.5 195.142 16.5 191V163C16.5 158.858 19.8579 155.5 24 155.5Z" stroke="#64748B"/>
+<text fill="#64748B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="29" y="182.091">Estudiante</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="16" y="251.591">Correo electr&#xf3;nico</tspan></text>
+<path d="M24 263.5H308C312.142 263.5 315.5 266.858 315.5 271V299C315.5 303.142 312.142 306.5 308 306.5H24C19.8579 306.5 16.5 303.142 16.5 299V271C16.5 266.858 19.8579 263.5 24 263.5Z" fill="#F1F5F9"/>
+<path d="M24 263.5H308C312.142 263.5 315.5 266.858 315.5 271V299C315.5 303.142 312.142 306.5 308 306.5H24C19.8579 306.5 16.5 303.142 16.5 299V271C16.5 266.858 19.8579 263.5 24 263.5Z" stroke="#64748B"/>
+<text fill="#64748B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="29" y="290.091">estudiante@ejemplo.cl</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="16" y="326.864">El correo no puede modificarse.</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="16" y="359.591">Cuenta creada: 01/03/2027</tspan></text>
+<path d="M16 387C16 382.582 19.5817 379 24 379H208C212.418 379 216 382.582 216 387V415C216 419.418 212.418 423 208 423H24C19.5817 423 16 419.418 16 415V387Z" fill="#2563EB"/>
+<path d="M56.1333 395C56.485 395.005 56.8205 395.149 57.0667 395.4L59.6 397.933C59.8512 398.18 59.995 398.515 60 398.867V405.667C60 406.02 59.8595 406.359 59.6095 406.609C59.3594 406.86 59.0203 407 58.6667 407H49.3333C48.9797 407 48.6406 406.86 48.3905 406.609C48.1405 406.359 48 406.02 48 405.667V396.333C48 395.98 48.1405 395.641 48.3905 395.391C48.6406 395.14 48.9797 395 49.3333 395H56.1333Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M57.3333 407V402.333C57.3333 402.156 57.2631 401.987 57.138 401.862C57.013 401.737 56.8434 401.667 56.6666 401.667H51.3333C51.1565 401.667 50.9869 401.737 50.8619 401.862C50.7369 401.987 50.6666 402.156 50.6666 402.333V407" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M50.6666 395V397.667C50.6666 397.843 50.7369 398.013 50.8619 398.138C50.9869 398.263 51.1565 398.333 51.3333 398.333H56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="70" y="406.091">Guardar cambios</tspan></text>
+</g>
+<defs>
+<clipPath id="clip0_14_307">
+<rect width="390" height="844" fill="white"/>
+</clipPath>
+</defs>
+</svg>

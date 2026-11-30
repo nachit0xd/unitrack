@@ -1,0 +1,39 @@
+<svg width="1440" height="1024" viewBox="0 0 1440 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1440" height="1024" fill="#F8FAFC"/>
+<g clip-path="url(#clip0_13_59)">
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="32" font-weight="bold" letter-spacing="0em"><tspan x="649.5" y="103.136">UniTrack</tspan></text>
+<rect x="500.5" y="135.5" width="439" height="643" rx="11.5" fill="white"/>
+<rect x="500.5" y="135.5" width="439" height="643" rx="11.5" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="525" y="187.182">Crear cuenta</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="525" y="225.318">Comienza a organizar tus estudios.</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="525" y="258.591">Nombre</tspan></text>
+<path d="M533 270.5H817C821.142 270.5 824.5 273.858 824.5 278V306C824.5 310.142 821.142 313.5 817 313.5H533C528.858 313.5 525.5 310.142 525.5 306V278C525.5 273.858 528.858 270.5 533 270.5Z" fill="white"/>
+<path d="M533 270.5H817C821.142 270.5 824.5 273.858 824.5 278V306C824.5 310.142 821.142 313.5 817 313.5H533C528.858 313.5 525.5 310.142 525.5 306V278C525.5 273.858 528.858 270.5 533 270.5Z" stroke="#64748B"/>
+<text fill="#64748B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="538" y="297.091">Nombre completo</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="525" y="366.591">Correo electr&#xf3;nico</tspan></text>
+<path d="M533 378.5H817C821.142 378.5 824.5 381.858 824.5 386V414C824.5 418.142 821.142 421.5 817 421.5H533C528.858 421.5 525.5 418.142 525.5 414V386C525.5 381.858 528.858 378.5 533 378.5Z" fill="white"/>
+<path d="M533 378.5H817C821.142 378.5 824.5 381.858 824.5 386V414C824.5 418.142 821.142 421.5 817 421.5H533C528.858 421.5 525.5 418.142 525.5 414V386C525.5 381.858 528.858 378.5 533 378.5Z" stroke="#64748B"/>
+<text fill="#64748B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="538" y="405.091">estudiante@ejemplo.cl</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="525" y="474.591">Contrase&#xf1;a</tspan></text>
+<path d="M533 486.5H817C821.142 486.5 824.5 489.858 824.5 494V522C824.5 526.142 821.142 529.5 817 529.5H533C528.858 529.5 525.5 526.142 525.5 522V494C525.5 489.858 528.858 486.5 533 486.5Z" fill="white"/>
+<path d="M533 486.5H817C821.142 486.5 824.5 489.858 824.5 494V522C824.5 526.142 821.142 529.5 817 529.5H533C528.858 529.5 525.5 526.142 525.5 522V494C525.5 489.858 528.858 486.5 533 486.5Z" stroke="#64748B"/>
+<text fill="#64748B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="538" y="513.091">&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;&#x2022;</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="525" y="549.864">Consulta los requisitos de contrase&#xf1;a.</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="525" y="582.591">Confirmar contrase&#xf1;a</tspan></text>
+<path d="M533 594.5H817C821.142 594.5 824.5 597.858 824.5 602V630C824.5 634.142 821.142 637.5 817 637.5H533C528.858 637.5 525.5 634.142 525.5 630V602C525.5 597.858 528.858 594.5 533 594.5Z" fill="white"/>
+<path d="M533 594.5H817C821.142 594.5 824.5 597.858 824.5 602V630C824.5 634.142 821.142 637.5 817 637.5H533C528.858 637.5 525.5 634.142 525.5 630V602C525.5 597.858 528.858 594.5 533 594.5Z" stroke="#64748B"/>
+<text fill="#64748B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="538" y="621.091">Repite tu contrase&#xf1;a</tspan></text>
+<path d="M525 685C525 680.582 528.582 677 533 677H717C721.418 677 725 680.582 725 685V713C725 717.418 721.418 721 717 721H533C528.582 721 525 717.418 525 713V685Z" fill="#2563EB"/>
+<path d="M579.667 705V703.667C579.667 702.959 579.386 702.281 578.886 701.781C578.386 701.281 577.707 701 577 701H573C572.293 701 571.614 701.281 571.114 701.781C570.614 702.281 570.333 702.959 570.333 703.667V705" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M577.667 695.667C577.667 697.139 576.473 698.333 575 698.333C573.527 698.333 572.333 697.139 572.333 695.667C572.333 694.194 573.527 693 575 693C576.473 693 577.667 694.194 577.667 695.667Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M581.667 696.333V700.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M583.667 698.333H579.667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="593" y="704.091">Crear cuenta</tspan></text>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="525" y="750.591">&#xbf;Ya tienes cuenta? Inicia sesi&#xf3;n</tspan></text>
+</g>
+<defs>
+<clipPath id="clip0_13_59">
+<rect width="440" height="707" fill="white" transform="translate(500 72)"/>
+</clipPath>
+</defs>
+</svg>

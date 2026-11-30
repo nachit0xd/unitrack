@@ -7,8 +7,8 @@
 |---|---|
 | Project | UniTrack |
 | Document | Design System Specification |
-| Version | 1.0 |
-| Status | Initial Design Foundations |
+| Version | 1.1 |
+| Status | Design Foundations and Figma Reference Library |
 | Project Phase | Phase 0 - Planning and Design |
 | Initial Theme | Light |
 
@@ -486,7 +486,11 @@ unsupported by the persistence model.
 
 ## 10. Iconography
 
-The proposed icon library is Lucide React.
+The approved implementation icon library is Lucide React. The Figma file includes 25 local vector components imported from official Lucide SVG assets, named Icon/Lucide/icon-name. Base size is 24 × 24px with original line geometry; navigation uses 20px, buttons 16px, alerts 18px and academic cards 20px. Use semantic color variables for contextual stroke/fill colors. Text remains present for status and action meaning. The initial subset uses trash for deletion and info for warnings where a dedicated warning SVG was unavailable.
+
+Inventory: book-open, layout-dashboard, calendar-days, user-round, layers, log-out, menu, plus, pencil, info, circle-x, circle-check, save, log-in, user-plus, trash, arrow-left, percent, chart-column, clock, clipboard-list, badge-check, chevron-right, x, shield-check.
+
+Source: [Lucide repository](https://github.com/lucide-icons/lucide); retain applicable [license notices](https://github.com/lucide-icons/lucide/blob/main/LICENSE) when distributing icon artwork.
 
 Iconography shall use a consistent
 line-based visual style.
@@ -600,6 +604,14 @@ The technical design documents shall
 remain usable without requiring
 access to a proprietary design tool.
 
+### 14.1. Materialized reference library
+
+[Editable Figma file](https://www.figma.com/design/wU7WkRQXZbT3h0VH9zTqit/UniTrack-%E2%80%94-UI-UX-Design) · [Wireframe inventory](../wireframes/README.md)
+
+The existing file contains 91 variables in Primitives (22), Colors (35), Spacing (9), Geometry (14) and Typography (11), plus seven text styles. The initial 27 main components/variants comprise Button (6), Field (4), AcademicStatus (6), Alert (4), NavItem (2), MetricCard, CourseCard, PeriodCard, WeightDistribution and AssessmentRow. The 25 additional Lucide components bring the total to 52. Shared components use nested icon instances; screen navigation and button instances were adjusted for their labels.
+
+The CSS tokens remain the implementation reference. Not every CSS token (e.g. motion, shadows and layer ordering) has a corresponding Figma variable. The 34 CMP responsibilities describe planned React behavior, not 34 Figma component families. The full interactive prototype is optional and remains unbuilt.
+
 ## 15. Design Decisions
 
 | ID | Decision |
@@ -657,11 +669,9 @@ The specification includes:
 - CSS reference design tokens.
 - Thirteen design decisions.
 
-Detailed component implementation,
-screen-specific layouts, and accessibility
-verification remain pending.
+Screen-specific layouts and the initial editable Figma reference library have been completed and visually approved by the project owner. React implementation and runtime accessibility verification remain pending.
 
-**Design foundations:** Initial specification complete.
+**Design foundations and visual reference library:** Complete for Phase 0.
 
 **Component implementation:** Not started.
 

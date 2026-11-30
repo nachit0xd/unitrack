@@ -1,0 +1,200 @@
+<svg width="1440" height="1024" viewBox="0 0 1440 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_13_271)">
+<rect width="1440" height="1024" fill="#F8FAFC"/>
+<rect width="248" height="1024" fill="#0F172A"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="16" y="59.1818">UniTrack</tspan></text>
+<text fill="#94A3B8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="16" y="93.8636">PER&#xcd;ODO ACTIVO</tspan></text>
+<rect x="16" y="113" width="216" height="64" rx="8" fill="#1E293B"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="28" y="138.591">Semestre 2027-1</tspan></text>
+<text fill="#CBD5E1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="28" y="161.864">Cambiar per&#xed;odo</tspan></text>
+<text fill="#94A3B8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="16" y="204.864">GENERAL</tspan></text>
+<path d="M16 232C16 227.582 19.5817 224 24 224H224C228.418 224 232 227.582 232 232V260C232 264.418 228.418 268 224 268H24C19.5817 268 16 264.418 16 260V232Z" fill="#0F172A"/>
+<path d="M35.3333 238.5H39.5C39.9602 238.5 40.3333 238.873 40.3333 239.333V245.167C40.3333 245.627 39.9602 246 39.5 246H35.3333C34.8731 246 34.5 245.627 34.5 245.167V239.333C34.5 238.873 34.8731 238.5 35.3333 238.5Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M44.5 238.5H48.6667C49.1269 238.5 49.5 238.873 49.5 239.333V241.833C49.5 242.294 49.1269 242.667 48.6667 242.667H44.5C44.0398 242.667 43.6667 242.294 43.6667 241.833V239.333C43.6667 238.873 44.0398 238.5 44.5 238.5Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M44.5 246H48.6667C49.1269 246 49.5 246.373 49.5 246.833V252.667C49.5 253.127 49.1269 253.5 48.6667 253.5H44.5C44.0398 253.5 43.6667 253.127 43.6667 252.667V246.833C43.6667 246.373 44.0398 246 44.5 246Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M35.3333 249.333H39.5C39.9602 249.333 40.3333 249.706 40.3333 250.167V252.667C40.3333 253.127 39.9602 253.5 39.5 253.5H35.3333C34.8731 253.5 34.5 253.127 34.5 252.667V250.167C34.5 249.706 34.8731 249.333 35.3333 249.333Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<text fill="#CBD5E1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="60" y="251.818">Inicio</tspan></text>
+<path d="M16 292C16 287.582 19.5817 284 24 284H224C228.418 284 232 287.582 232 292V320C232 324.418 228.418 328 224 328H24C19.5817 328 16 324.418 16 320V292Z" fill="#0F172A"/>
+<g clip-path="url(#clip1_13_271)">
+<path d="M42.6917 297.817C42.4745 297.718 42.2387 297.666 42 297.666C41.7613 297.666 41.5255 297.718 41.3083 297.817L34.1667 301.067C34.0188 301.132 33.8931 301.239 33.8048 301.374C33.7165 301.509 33.6695 301.667 33.6695 301.829C33.6695 301.991 33.7165 302.149 33.8048 302.284C33.8931 302.42 34.0188 302.526 34.1667 302.592L41.3167 305.85C41.5338 305.949 41.7697 306 42.0083 306C42.247 306 42.4829 305.949 42.7 305.85L49.85 302.6C49.9979 302.535 50.1236 302.428 50.2119 302.293C50.3001 302.157 50.3471 301.999 50.3471 301.837C50.3471 301.676 50.3001 301.518 50.2119 301.382C50.1236 301.247 49.9979 301.14 49.85 301.075L42.6917 297.817Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M33.6667 306C33.6663 306.159 33.7116 306.316 33.7973 306.45C33.8829 306.584 34.0053 306.691 34.15 306.758L41.3167 310.017C41.5327 310.114 41.7671 310.165 42.0042 310.165C42.2413 310.165 42.4757 310.114 42.6917 310.017L49.8417 306.767C49.9892 306.7 50.1142 306.593 50.2015 306.456C50.2888 306.32 50.3346 306.162 50.3333 306" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M33.6667 310.167C33.6663 310.326 33.7116 310.482 33.7973 310.617C33.8829 310.751 34.0053 310.858 34.15 310.925L41.3167 314.183C41.5327 314.281 41.7671 314.332 42.0042 314.332C42.2413 314.332 42.4757 314.281 42.6917 314.183L49.8417 310.933C49.9892 310.867 50.1142 310.759 50.2015 310.623C50.2888 310.487 50.3346 310.328 50.3333 310.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+</g>
+<text fill="#CBD5E1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="60" y="311.818">Per&#xed;odos</tspan></text>
+<path d="M16 352C16 347.582 19.5817 344 24 344H224C228.418 344 232 347.582 232 352V380C232 384.418 228.418 388 224 388H24C19.5817 388 16 384.418 16 380V352Z" fill="#2563EB"/>
+<path d="M42 360.167V373.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M48.6675 371.833C49.1094 371.833 49.5331 371.657 49.8455 371.345C50.1579 371.032 50.3333 370.609 50.3333 370.167V360.167C50.3333 359.725 50.1579 359.301 49.8455 358.988C49.5331 358.676 49.1094 358.5 48.6675 358.5L45.3333 358.502C44.6866 358.501 44.0487 358.652 43.4702 358.941C42.8916 359.23 42.3883 359.649 42 360.167C41.6119 359.649 41.1086 359.229 40.5301 358.94C39.9515 358.651 39.3135 358.5 38.6667 358.5H35.3333C34.8913 358.5 34.4674 358.676 34.1548 358.988C33.8423 359.301 33.6667 359.725 33.6667 360.167V370.167C33.6667 370.609 33.8421 371.032 34.1545 371.345C34.4669 371.657 34.8906 371.833 35.3325 371.833H38.6667C39.3135 371.833 39.9515 371.984 40.5301 372.273C41.1086 372.563 41.6119 372.983 42 373.5C42.3881 372.983 42.8914 372.563 43.4699 372.273C44.0485 371.984 44.6865 371.833 45.3333 371.833H48.6675Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="60" y="371.818">Asignaturas</tspan></text>
+<path d="M16 412C16 407.582 19.5817 404 24 404H224C228.418 404 232 407.582 232 412V440C232 444.418 228.418 448 224 448H24C19.5817 448 16 444.418 16 440V412Z" fill="#0F172A"/>
+<path d="M38.6667 417.667V420.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M45.3333 417.667V420.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M36.1667 418.5H47.8333C48.7538 418.5 49.5 419.246 49.5 420.167V431.833C49.5 432.754 48.7538 433.5 47.8333 433.5H36.1667C35.2462 433.5 34.5 432.754 34.5 431.833V420.167C34.5 419.246 35.2462 418.5 36.1667 418.5Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M34.5 423.5H49.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M38.6667 426.833H38.675" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M42 426.833H42.0083" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M45.3333 426.833H45.3417" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M38.6667 430.167H38.675" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M42 430.167H42.0083" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M45.3333 430.167H45.3417" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<text fill="#CBD5E1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="60" y="431.818">Calendario</tspan></text>
+<path d="M16 868C16 863.582 19.5817 860 24 860H224C228.418 860 232 863.582 232 868V896C232 900.418 228.418 904 224 904H24C19.5817 904 16 900.418 16 896V868Z" fill="#0F172A"/>
+<path d="M46.1667 878.667C46.1667 880.968 44.3012 882.833 42 882.833C39.6988 882.833 37.8333 880.968 37.8333 878.667C37.8333 876.365 39.6988 874.5 42 874.5C44.3012 874.5 46.1667 876.365 46.1667 878.667Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M48.6667 889.5C48.6667 887.732 47.9643 886.036 46.714 884.786C45.4638 883.536 43.7681 882.833 42 882.833C40.2319 882.833 38.5362 883.536 37.286 884.786C36.0357 886.036 35.3333 887.732 35.3333 889.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<text fill="#CBD5E1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="60" y="887.818">Mi perfil</tspan></text>
+<path d="M16 928C16 923.582 19.5817 920 24 920H224C228.418 920 232 923.582 232 928V956C232 960.418 228.418 964 224 964H24C19.5817 964 16 960.418 16 956V928Z" fill="#0F172A"/>
+<path d="M45.3333 946.167L49.5 942L45.3333 937.833" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M49.5 942H39.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M39.5 949.5H36.1667C35.7246 949.5 35.3007 949.324 34.9882 949.012C34.6756 948.699 34.5 948.275 34.5 947.833V936.167C34.5 935.725 34.6756 935.301 34.9882 934.988C35.3007 934.676 35.7246 934.5 36.1667 934.5H39.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<text fill="#CBD5E1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="60" y="947.818">Cerrar sesi&#xf3;n</tspan></text>
+<rect width="1192" height="64" transform="translate(248)" fill="white"/>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="280" y="37.0909">Asignaturas</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1336" y="37.0909">Estudiante</tspan></text>
+<g clip-path="url(#clip2_13_271)">
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="280" y="123.182">Bases de Datos</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="280" y="151.591">INF-301 &#xb7; Aprobaci&#xf3;n: 4,00</tspan></text>
+<path d="M1146 111.5C1146 107.082 1149.58 103.5 1154 103.5H1338C1342.42 103.5 1346 107.082 1346 111.5V139.5C1346 143.918 1342.42 147.5 1338 147.5H1154C1149.58 147.5 1146 143.918 1146 139.5V111.5Z" fill="#2563EB"/>
+<g clip-path="url(#clip3_13_271)">
+<path d="M1190.12 122.041C1190.47 121.689 1190.67 121.211 1190.67 120.712C1190.67 120.214 1190.47 119.736 1190.12 119.384C1189.76 119.031 1189.29 118.833 1188.79 118.833C1188.29 118.833 1187.81 119.031 1187.46 119.383L1178.56 128.283C1178.41 128.437 1178.29 128.627 1178.23 128.836L1177.35 131.737C1177.33 131.795 1177.33 131.856 1177.34 131.914C1177.36 131.973 1177.39 132.026 1177.43 132.069C1177.47 132.111 1177.53 132.141 1177.59 132.156C1177.64 132.171 1177.71 132.169 1177.76 132.152L1180.66 131.272C1180.87 131.208 1181.06 131.095 1181.22 130.941L1190.12 122.041Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M1186 120.833L1188.67 123.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="1200" y="130.591">Editar asignatura</tspan></text>
+</g>
+<g clip-path="url(#clip4_13_271)">
+<path d="M292 179.5H568C574.351 179.5 579.5 184.649 579.5 191V316C579.5 322.351 574.351 327.5 568 327.5H292C285.649 327.5 280.5 322.351 280.5 316V191C280.5 184.649 285.649 179.5 292 179.5Z" fill="white"/>
+<path d="M292 179.5H568C574.351 179.5 579.5 184.649 579.5 191V316C579.5 322.351 574.351 327.5 568 327.5H292C285.649 327.5 280.5 322.351 280.5 316V191C280.5 184.649 285.649 179.5 292 179.5Z" stroke="#E2E8F0"/>
+<path d="M299.5 198.5V211.833C299.5 212.275 299.676 212.699 299.988 213.012C300.301 213.324 300.725 213.5 301.167 213.5H314.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M312 210.167V203.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M307.833 210.167V200.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M303.667 210.167V207.667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="297" y="237.591">Promedio actual</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="32" font-weight="bold" letter-spacing="0em"><tspan x="297" y="280.136">5,18</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="297" y="307.864">55% calificado</tspan></text>
+<path d="M616 179.5H892C898.351 179.5 903.5 184.649 903.5 191V316C903.5 322.351 898.351 327.5 892 327.5H616C609.649 327.5 604.5 322.351 604.5 316V191C604.5 184.649 609.649 179.5 616 179.5Z" fill="white"/>
+<path d="M616 179.5H892C898.351 179.5 903.5 184.649 903.5 191V316C903.5 322.351 898.351 327.5 892 327.5H616C609.649 327.5 604.5 322.351 604.5 316V191C604.5 184.649 609.649 179.5 616 179.5Z" stroke="#E2E8F0"/>
+<path d="M623.5 198.5V211.833C623.5 212.275 623.676 212.699 623.988 213.012C624.301 213.324 624.725 213.5 625.167 213.5H638.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M636 210.167V203.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M631.833 210.167V200.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M627.667 210.167V207.667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="621" y="237.591">Promedio final</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="32" font-weight="bold" letter-spacing="0em"><tspan x="621" y="280.136">&#x2014;</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="621" y="307.864">Pendiente</tspan></text>
+<path d="M940 179.5H1216C1222.35 179.5 1227.5 184.649 1227.5 191V316C1227.5 322.351 1222.35 327.5 1216 327.5H940C933.649 327.5 928.5 322.351 928.5 316V191C928.5 184.649 933.649 179.5 940 179.5Z" fill="white"/>
+<path d="M940 179.5H1216C1222.35 179.5 1227.5 184.649 1227.5 191V316C1227.5 322.351 1222.35 327.5 1216 327.5H940C933.649 327.5 928.5 322.351 928.5 316V191C928.5 184.649 933.649 179.5 940 179.5Z" stroke="#E2E8F0"/>
+<path d="M947.5 198.5V211.833C947.5 212.275 947.676 212.699 947.988 213.012C948.301 213.324 948.725 213.5 949.167 213.5H962.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M960 210.167V203.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M955.833 210.167V200.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M951.667 210.167V207.667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="945" y="237.591">Nota requerida</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="32" font-weight="bold" letter-spacing="0em"><tspan x="945" y="280.136">2,56</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="945" y="307.864">Estimaci&#xf3;n</tspan></text>
+</g>
+<g clip-path="url(#clip5_13_271)">
+<path d="M292 352.5H608C614.351 352.5 619.5 357.649 619.5 364V494C619.5 500.351 614.351 505.5 608 505.5H292C285.649 505.5 280.5 500.351 280.5 494V364C280.5 357.649 285.649 352.5 292 352.5Z" fill="white"/>
+<path d="M292 352.5H608C614.351 352.5 619.5 357.649 619.5 364V494C619.5 500.351 614.351 505.5 608 505.5H292C285.649 505.5 280.5 500.351 280.5 494V364C280.5 357.649 285.649 352.5 292 352.5Z" stroke="#E2E8F0"/>
+<path d="M312.833 373.167L301.167 384.833" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M304.5 374.417C304.5 375.567 303.567 376.5 302.417 376.5C301.266 376.5 300.333 375.567 300.333 374.417C300.333 373.266 301.266 372.333 302.417 372.333C303.567 372.333 304.5 373.266 304.5 374.417Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M313.667 383.583C313.667 384.734 312.734 385.667 311.583 385.667C310.433 385.667 309.5 384.734 309.5 383.583C309.5 382.433 310.433 381.5 311.583 381.5C312.734 381.5 313.667 382.433 313.667 383.583Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="18" font-weight="600" letter-spacing="0em"><tspan x="297" y="414.545">Distribuci&#xf3;n de ponderaciones</tspan></text>
+<g clip-path="url(#clip6_13_271)">
+<rect x="297" y="427" width="165" height="12" fill="#2563EB"/>
+<rect x="462" y="427" width="75" height="12" fill="#94A3B8"/>
+<rect x="537" y="427" width="60" height="12" fill="#E2E8F0"/>
+</g>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="297" y="460.591">55% calificada &#xb7; 25% sin calificar</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="297" y="485.591">20% sin asignar</tspan></text>
+<rect x="644.5" y="352.5" width="679" height="217" rx="11.5" fill="white"/>
+<rect x="644.5" y="352.5" width="679" height="217" rx="11.5" stroke="#E2E8F0"/>
+<path d="M669 383C669 379.686 671.686 377 675 377H792C795.314 377 798 379.686 798 383V471C798 474.314 795.314 477 792 477H675C671.686 477 669 474.314 669 471V383Z" fill="#EFF6FF"/>
+<g clip-path="url(#clip7_13_271)">
+<path d="M695.667 427C695.667 430.682 692.682 433.667 689 433.667C685.318 433.667 682.333 430.682 682.333 427C682.333 423.318 685.318 420.333 689 420.333C692.682 420.333 695.667 423.318 695.667 427Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1D4ED8"/>
+<path d="M689 423V427L691.667 428.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1D4ED8"/>
+</g>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="705" y="432.091">En progreso</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="669" y="508.318">45% restante &#xb7; 20% sin asignar</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="669" y="541.591">Resultado estimado sobre toda la ponderaci&#xf3;n restante.</tspan></text>
+</g>
+<g clip-path="url(#clip8_13_271)">
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" font-weight="600" letter-spacing="0em"><tspan x="280" y="624">Evaluaciones</tspan></text>
+<path d="M1160 602C1160 597.582 1163.58 594 1168 594H1352C1356.42 594 1360 597.582 1360 602V630C1360 634.418 1356.42 638 1352 638H1168C1163.58 638 1160 634.418 1160 630V602Z" fill="#2563EB"/>
+<path d="M1184.83 616H1194.17" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M1189.5 611.333V620.667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="1205.5" y="621.091">+ Nueva evaluaci&#xf3;n</tspan></text>
+</g>
+<g clip-path="url(#clip9_13_271)">
+<path d="M292 662.5H608C614.351 662.5 619.5 667.649 619.5 674V816C619.5 822.351 614.351 827.5 608 827.5H292C285.649 827.5 280.5 822.351 280.5 816V674C280.5 667.649 285.649 662.5 292 662.5Z" fill="white"/>
+<path d="M292 662.5H608C614.351 662.5 619.5 667.649 619.5 674V816C619.5 822.351 614.351 827.5 608 827.5H292C285.649 827.5 280.5 822.351 280.5 816V674C280.5 667.649 285.649 662.5 292 662.5Z" stroke="#E2E8F0"/>
+<path d="M304.5 680.667H309.5C309.96 680.667 310.333 681.04 310.333 681.5V683.167C310.333 683.627 309.96 684 309.5 684H304.5C304.04 684 303.667 683.627 303.667 683.167V681.5C303.667 681.04 304.04 680.667 304.5 680.667Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M310.333 682.333H312C312.442 682.333 312.866 682.509 313.179 682.821C313.491 683.134 313.667 683.558 313.667 684V695.667C313.667 696.109 313.491 696.533 313.179 696.845C312.866 697.158 312.442 697.333 312 697.333H302C301.558 697.333 301.134 697.158 300.821 696.845C300.509 696.533 300.333 696.109 300.333 695.667V684C300.333 683.558 300.509 683.134 300.821 682.821C301.134 682.509 301.558 682.333 302 682.333H303.667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M307 688.167H310.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M307 692.333H310.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M303.667 688.167H303.675" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M303.667 692.333H303.675" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="600" letter-spacing="0em"><tspan x="297" y="722.318">Certamen 1</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="297" y="747.591">30% &#xb7; 15/04/2027</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" font-weight="600" letter-spacing="0em"><tspan x="297" y="780.5">5,50</tspan></text>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="297" y="807.591">Gestionar calificaci&#xf3;n</tspan></text>
+<path d="M656 662.5H972C978.351 662.5 983.5 667.649 983.5 674V816C983.5 822.351 978.351 827.5 972 827.5H656C649.649 827.5 644.5 822.351 644.5 816V674C644.5 667.649 649.649 662.5 656 662.5Z" fill="white"/>
+<path d="M656 662.5H972C978.351 662.5 983.5 667.649 983.5 674V816C983.5 822.351 978.351 827.5 972 827.5H656C649.649 827.5 644.5 822.351 644.5 816V674C644.5 667.649 649.649 662.5 656 662.5Z" stroke="#E2E8F0"/>
+<path d="M668.5 680.667H673.5C673.96 680.667 674.333 681.04 674.333 681.5V683.167C674.333 683.627 673.96 684 673.5 684H668.5C668.04 684 667.667 683.627 667.667 683.167V681.5C667.667 681.04 668.04 680.667 668.5 680.667Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M674.333 682.333H676C676.442 682.333 676.866 682.509 677.178 682.821C677.491 683.134 677.667 683.558 677.667 684V695.667C677.667 696.109 677.491 696.533 677.178 696.845C676.866 697.158 676.442 697.333 676 697.333H666C665.558 697.333 665.134 697.158 664.821 696.845C664.509 696.533 664.333 696.109 664.333 695.667V684C664.333 683.558 664.509 683.134 664.821 682.821C665.134 682.509 665.558 682.333 666 682.333H667.667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M671 688.167H674.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M671 692.333H674.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M667.667 688.167H667.675" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M667.667 692.333H667.675" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="600" letter-spacing="0em"><tspan x="661" y="722.318">Control 1</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="661" y="747.591">25% &#xb7; 08/04/2027</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" font-weight="600" letter-spacing="0em"><tspan x="661" y="780.5">4,80</tspan></text>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="661" y="807.591">Gestionar calificaci&#xf3;n</tspan></text>
+<path d="M1020 662.5H1336C1342.35 662.5 1347.5 667.649 1347.5 674V816C1347.5 822.351 1342.35 827.5 1336 827.5H1020C1013.65 827.5 1008.5 822.351 1008.5 816V674C1008.5 667.649 1013.65 662.5 1020 662.5Z" fill="white"/>
+<path d="M1020 662.5H1336C1342.35 662.5 1347.5 667.649 1347.5 674V816C1347.5 822.351 1342.35 827.5 1336 827.5H1020C1013.65 827.5 1008.5 822.351 1008.5 816V674C1008.5 667.649 1013.65 662.5 1020 662.5Z" stroke="#E2E8F0"/>
+<path d="M1032.5 680.667H1037.5C1037.96 680.667 1038.33 681.04 1038.33 681.5V683.167C1038.33 683.627 1037.96 684 1037.5 684H1032.5C1032.04 684 1031.67 683.627 1031.67 683.167V681.5C1031.67 681.04 1032.04 680.667 1032.5 680.667Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M1038.33 682.333H1040C1040.44 682.333 1040.87 682.509 1041.18 682.821C1041.49 683.134 1041.67 683.558 1041.67 684V695.667C1041.67 696.109 1041.49 696.533 1041.18 696.845C1040.87 697.158 1040.44 697.333 1040 697.333H1030C1029.56 697.333 1029.13 697.158 1028.82 696.845C1028.51 696.533 1028.33 696.109 1028.33 695.667V684C1028.33 683.558 1028.51 683.134 1028.82 682.821C1029.13 682.509 1029.56 682.333 1030 682.333H1031.67" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M1035 688.167H1038.33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M1035 692.333H1038.33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M1031.67 688.167H1031.67" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M1031.67 692.333H1031.67" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="600" letter-spacing="0em"><tspan x="1025" y="722.318">Proyecto</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="1025" y="747.591">25% &#xb7; 30/05/2027</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" font-weight="600" letter-spacing="0em"><tspan x="1025" y="780.5">Sin calificar</tspan></text>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1025" y="807.591">Gestionar calificaci&#xf3;n</tspan></text>
+</g>
+<path d="M288 852.5H472C476.142 852.5 479.5 855.858 479.5 860V888C479.5 892.142 476.142 895.5 472 895.5H288C283.858 895.5 280.5 892.142 280.5 888V860C280.5 855.858 283.858 852.5 288 852.5Z" fill="white"/>
+<path d="M288 852.5H472C476.142 852.5 479.5 855.858 479.5 860V888C479.5 892.142 476.142 895.5 472 895.5H288C283.858 895.5 280.5 892.142 280.5 888V860C280.5 855.858 283.858 852.5 288 852.5Z" stroke="#64748B"/>
+<path d="M320.667 869.333L311.333 878.667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#0F172A"/>
+<path d="M314 870.333C314 871.254 313.254 872 312.333 872C311.413 872 310.667 871.254 310.667 870.333C310.667 869.413 311.413 868.667 312.333 868.667C313.254 868.667 314 869.413 314 870.333Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#0F172A"/>
+<path d="M321.333 877.667C321.333 878.587 320.587 879.333 319.667 879.333C318.746 879.333 318 878.587 318 877.667C318 876.746 318.746 876 319.667 876C320.587 876 321.333 876.746 321.333 877.667Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#0F172A"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="332" y="879.091">Configurar escala</tspan></text>
+</g>
+<defs>
+<clipPath id="clip0_13_271">
+<rect width="1440" height="1024" fill="white"/>
+</clipPath>
+<clipPath id="clip1_13_271">
+<rect width="20" height="20" fill="white" transform="translate(32 296)"/>
+</clipPath>
+<clipPath id="clip2_13_271">
+<rect width="1066" height="59" fill="white" transform="translate(280 96)"/>
+</clipPath>
+<clipPath id="clip3_13_271">
+<rect width="16" height="16" fill="white" transform="translate(1176 117.5)"/>
+</clipPath>
+<clipPath id="clip4_13_271">
+<rect width="948" height="149" fill="white" transform="translate(280 179)"/>
+</clipPath>
+<clipPath id="clip5_13_271">
+<rect width="1044" height="218" fill="white" transform="translate(280 352)"/>
+</clipPath>
+<clipPath id="clip6_13_271">
+<path d="M297 433C297 429.686 299.686 427 303 427H591C594.314 427 597 429.686 597 433C597 436.314 594.314 439 591 439H303C299.686 439 297 436.314 297 433Z" fill="white"/>
+</clipPath>
+<clipPath id="clip7_13_271">
+<rect width="16" height="16" fill="white" transform="translate(681 419)"/>
+</clipPath>
+<clipPath id="clip8_13_271">
+<rect width="1080" height="44" fill="white" transform="translate(280 594)"/>
+</clipPath>
+<clipPath id="clip9_13_271">
+<rect width="1068" height="166" fill="white" transform="translate(280 662)"/>
+</clipPath>
+</defs>
+</svg>

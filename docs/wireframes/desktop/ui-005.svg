@@ -1,0 +1,154 @@
+<svg width="1440" height="1024" viewBox="0 0 1440 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_13_157)">
+<rect width="1440" height="1024" fill="#F8FAFC"/>
+<rect width="248" height="1024" fill="#0F172A"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="16" y="59.1818">UniTrack</tspan></text>
+<text fill="#94A3B8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="16" y="93.8636">PER&#xcd;ODO ACTIVO</tspan></text>
+<rect x="16" y="113" width="216" height="64" rx="8" fill="#1E293B"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="28" y="138.591">Semestre 2027-1</tspan></text>
+<text fill="#CBD5E1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="28" y="161.864">Cambiar per&#xed;odo</tspan></text>
+<text fill="#94A3B8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="16" y="204.864">GENERAL</tspan></text>
+<path d="M16 232C16 227.582 19.5817 224 24 224H224C228.418 224 232 227.582 232 232V260C232 264.418 228.418 268 224 268H24C19.5817 268 16 264.418 16 260V232Z" fill="#0F172A"/>
+<path d="M35.3333 238.5H39.5C39.9602 238.5 40.3333 238.873 40.3333 239.333V245.167C40.3333 245.627 39.9602 246 39.5 246H35.3333C34.8731 246 34.5 245.627 34.5 245.167V239.333C34.5 238.873 34.8731 238.5 35.3333 238.5Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M44.5 238.5H48.6667C49.1269 238.5 49.5 238.873 49.5 239.333V241.833C49.5 242.294 49.1269 242.667 48.6667 242.667H44.5C44.0398 242.667 43.6667 242.294 43.6667 241.833V239.333C43.6667 238.873 44.0398 238.5 44.5 238.5Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M44.5 246H48.6667C49.1269 246 49.5 246.373 49.5 246.833V252.667C49.5 253.127 49.1269 253.5 48.6667 253.5H44.5C44.0398 253.5 43.6667 253.127 43.6667 252.667V246.833C43.6667 246.373 44.0398 246 44.5 246Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M35.3333 249.333H39.5C39.9602 249.333 40.3333 249.706 40.3333 250.167V252.667C40.3333 253.127 39.9602 253.5 39.5 253.5H35.3333C34.8731 253.5 34.5 253.127 34.5 252.667V250.167C34.5 249.706 34.8731 249.333 35.3333 249.333Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<text fill="#CBD5E1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="60" y="251.818">Inicio</tspan></text>
+<path d="M16 292C16 287.582 19.5817 284 24 284H224C228.418 284 232 287.582 232 292V320C232 324.418 228.418 328 224 328H24C19.5817 328 16 324.418 16 320V292Z" fill="#2563EB"/>
+<g clip-path="url(#clip1_13_157)">
+<path d="M42.6917 297.817C42.4745 297.718 42.2387 297.666 42 297.666C41.7613 297.666 41.5255 297.718 41.3083 297.817L34.1667 301.067C34.0188 301.132 33.8931 301.239 33.8048 301.374C33.7165 301.509 33.6695 301.667 33.6695 301.829C33.6695 301.991 33.7165 302.149 33.8048 302.284C33.8931 302.42 34.0188 302.526 34.1667 302.592L41.3167 305.85C41.5338 305.949 41.7697 306 42.0083 306C42.247 306 42.4829 305.949 42.7 305.85L49.85 302.6C49.9979 302.535 50.1236 302.428 50.2119 302.293C50.3001 302.157 50.3471 301.999 50.3471 301.837C50.3471 301.676 50.3001 301.518 50.2119 301.382C50.1236 301.247 49.9979 301.14 49.85 301.075L42.6917 297.817Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M33.6667 306C33.6663 306.159 33.7116 306.316 33.7973 306.45C33.8829 306.584 34.0053 306.691 34.15 306.758L41.3167 310.017C41.5327 310.114 41.7671 310.165 42.0042 310.165C42.2413 310.165 42.4757 310.114 42.6917 310.017L49.8417 306.767C49.9892 306.7 50.1142 306.593 50.2015 306.456C50.2888 306.32 50.3346 306.162 50.3333 306" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M33.6667 310.167C33.6663 310.326 33.7116 310.482 33.7973 310.617C33.8829 310.751 34.0053 310.858 34.15 310.925L41.3167 314.183C41.5327 314.281 41.7671 314.332 42.0042 314.332C42.2413 314.332 42.4757 314.281 42.6917 314.183L49.8417 310.933C49.9892 310.867 50.1142 310.759 50.2015 310.623C50.2888 310.487 50.3346 310.328 50.3333 310.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="60" y="311.818">Per&#xed;odos</tspan></text>
+<path d="M16 352C16 347.582 19.5817 344 24 344H224C228.418 344 232 347.582 232 352V380C232 384.418 228.418 388 224 388H24C19.5817 388 16 384.418 16 380V352Z" fill="#0F172A"/>
+<path d="M42 360.167V373.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M48.6675 371.833C49.1094 371.833 49.5331 371.657 49.8455 371.345C50.1579 371.032 50.3333 370.609 50.3333 370.167V360.167C50.3333 359.725 50.1579 359.301 49.8455 358.988C49.5331 358.676 49.1094 358.5 48.6675 358.5L45.3333 358.502C44.6866 358.501 44.0487 358.652 43.4702 358.941C42.8916 359.23 42.3883 359.649 42 360.167C41.6119 359.649 41.1086 359.229 40.5301 358.94C39.9515 358.651 39.3135 358.5 38.6667 358.5H35.3333C34.8913 358.5 34.4674 358.676 34.1548 358.988C33.8423 359.301 33.6667 359.725 33.6667 360.167V370.167C33.6667 370.609 33.8421 371.032 34.1545 371.345C34.4669 371.657 34.8906 371.833 35.3325 371.833H38.6667C39.3135 371.833 39.9515 371.984 40.5301 372.273C41.1086 372.563 41.6119 372.983 42 373.5C42.3881 372.983 42.8914 372.563 43.4699 372.273C44.0485 371.984 44.6865 371.833 45.3333 371.833H48.6675Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<text fill="#CBD5E1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="60" y="371.818">Asignaturas</tspan></text>
+<path d="M16 412C16 407.582 19.5817 404 24 404H224C228.418 404 232 407.582 232 412V440C232 444.418 228.418 448 224 448H24C19.5817 448 16 444.418 16 440V412Z" fill="#0F172A"/>
+<path d="M38.6667 417.667V420.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M45.3333 417.667V420.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M36.1667 418.5H47.8333C48.7538 418.5 49.5 419.246 49.5 420.167V431.833C49.5 432.754 48.7538 433.5 47.8333 433.5H36.1667C35.2462 433.5 34.5 432.754 34.5 431.833V420.167C34.5 419.246 35.2462 418.5 36.1667 418.5Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M34.5 423.5H49.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M38.6667 426.833H38.675" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M42 426.833H42.0083" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M45.3333 426.833H45.3417" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M38.6667 430.167H38.675" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M42 430.167H42.0083" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M45.3333 430.167H45.3417" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<text fill="#CBD5E1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="60" y="431.818">Calendario</tspan></text>
+<path d="M16 868C16 863.582 19.5817 860 24 860H224C228.418 860 232 863.582 232 868V896C232 900.418 228.418 904 224 904H24C19.5817 904 16 900.418 16 896V868Z" fill="#0F172A"/>
+<path d="M46.1667 878.667C46.1667 880.968 44.3012 882.833 42 882.833C39.6988 882.833 37.8333 880.968 37.8333 878.667C37.8333 876.365 39.6988 874.5 42 874.5C44.3012 874.5 46.1667 876.365 46.1667 878.667Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M48.6667 889.5C48.6667 887.732 47.9643 886.036 46.714 884.786C45.4638 883.536 43.7681 882.833 42 882.833C40.2319 882.833 38.5362 883.536 37.286 884.786C36.0357 886.036 35.3333 887.732 35.3333 889.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<text fill="#CBD5E1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="60" y="887.818">Mi perfil</tspan></text>
+<path d="M16 928C16 923.582 19.5817 920 24 920H224C228.418 920 232 923.582 232 928V956C232 960.418 228.418 964 224 964H24C19.5817 964 16 960.418 16 956V928Z" fill="#0F172A"/>
+<path d="M45.3333 946.167L49.5 942L45.3333 937.833" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M49.5 942H39.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M39.5 949.5H36.1667C35.7246 949.5 35.3007 949.324 34.9882 949.012C34.6756 948.699 34.5 948.275 34.5 947.833V936.167C34.5 935.725 34.6756 935.301 34.9882 934.988C35.3007 934.676 35.7246 934.5 36.1667 934.5H39.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<text fill="#CBD5E1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="60" y="947.818">Cerrar sesi&#xf3;n</tspan></text>
+<rect width="1192" height="64" transform="translate(248)" fill="white"/>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="280" y="37.0909">Per&#xed;odos</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1336" y="37.0909">Estudiante</tspan></text>
+<g clip-path="url(#clip2_13_157)">
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="280" y="123.182">Per&#xed;odos acad&#xe9;micos</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="280" y="151.591">Administra tus semestres y otros per&#xed;odos de estudio.</tspan></text>
+<path d="M1146 111.5C1146 107.082 1149.58 103.5 1154 103.5H1338C1342.42 103.5 1346 107.082 1346 111.5V139.5C1346 143.918 1342.42 147.5 1338 147.5H1154C1149.58 147.5 1146 143.918 1146 139.5V111.5Z" fill="#2563EB"/>
+<path d="M1181.33 125.5H1190.67" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M1186 120.833V130.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="1202" y="130.591">+ Nuevo per&#xed;odo</tspan></text>
+</g>
+<g clip-path="url(#clip3_13_157)">
+<path d="M292 179.5H608C614.351 179.5 619.5 184.649 619.5 191V326C619.5 332.351 614.351 337.5 608 337.5H292C285.649 337.5 280.5 332.351 280.5 326V191C280.5 184.649 285.649 179.5 292 179.5Z" fill="white"/>
+<path d="M292 179.5H608C614.351 179.5 619.5 184.649 619.5 191V326C619.5 332.351 614.351 337.5 608 337.5H292C285.649 337.5 280.5 332.351 280.5 326V191C280.5 184.649 285.649 179.5 292 179.5Z" stroke="#E2E8F0"/>
+<g clip-path="url(#clip4_13_157)">
+<path d="M307.692 197.817C307.475 197.718 307.239 197.666 307 197.666C306.761 197.666 306.525 197.718 306.308 197.817L299.167 201.067C299.019 201.132 298.893 201.239 298.805 201.374C298.717 201.509 298.67 201.667 298.67 201.829C298.67 201.991 298.717 202.149 298.805 202.284C298.893 202.42 299.019 202.526 299.167 202.592L306.317 205.85C306.534 205.949 306.77 206 307.008 206C307.247 206 307.483 205.949 307.7 205.85L314.85 202.6C314.998 202.535 315.124 202.428 315.212 202.293C315.3 202.157 315.347 201.999 315.347 201.837C315.347 201.676 315.3 201.518 315.212 201.382C315.124 201.247 314.998 201.14 314.85 201.075L307.692 197.817Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M298.667 206C298.666 206.159 298.712 206.316 298.797 206.45C298.883 206.584 299.005 206.691 299.15 206.758L306.317 210.017C306.533 210.114 306.767 210.165 307.004 210.165C307.241 210.165 307.476 210.114 307.692 210.017L314.842 206.767C314.989 206.7 315.114 206.593 315.201 206.456C315.289 206.32 315.335 206.162 315.333 206" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M298.667 210.167C298.666 210.326 298.712 210.482 298.797 210.617C298.883 210.751 299.005 210.858 299.15 210.925L306.317 214.183C306.533 214.281 306.767 214.332 307.004 214.332C307.241 214.332 307.476 214.281 307.692 214.183L314.842 210.933C314.989 210.867 315.114 210.759 315.201 210.623C315.289 210.487 315.335 210.328 315.333 210.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+</g>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="18" font-weight="600" letter-spacing="0em"><tspan x="297" y="241.545">Primer semestre 2027</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="297" y="267.591">01/03/2027 &#x2013; 31/07/2027</tspan></text>
+<text fill="#15803D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="297" y="292.591">Per&#xed;odo activo</tspan></text>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="297" y="317.591">Ver asignaturas</tspan></text>
+<path d="M656 179.5H972C978.351 179.5 983.5 184.649 983.5 191V326C983.5 332.351 978.351 337.5 972 337.5H656C649.649 337.5 644.5 332.351 644.5 326V191C644.5 184.649 649.649 179.5 656 179.5Z" fill="white"/>
+<path d="M656 179.5H972C978.351 179.5 983.5 184.649 983.5 191V326C983.5 332.351 978.351 337.5 972 337.5H656C649.649 337.5 644.5 332.351 644.5 326V191C644.5 184.649 649.649 179.5 656 179.5Z" stroke="#E2E8F0"/>
+<g clip-path="url(#clip5_13_157)">
+<path d="M671.692 197.817C671.475 197.718 671.239 197.666 671 197.666C670.761 197.666 670.525 197.718 670.308 197.817L663.167 201.067C663.019 201.132 662.893 201.239 662.805 201.374C662.717 201.509 662.67 201.667 662.67 201.829C662.67 201.991 662.717 202.149 662.805 202.284C662.893 202.42 663.019 202.526 663.167 202.592L670.317 205.85C670.534 205.949 670.77 206 671.008 206C671.247 206 671.483 205.949 671.7 205.85L678.85 202.6C678.998 202.535 679.124 202.428 679.212 202.293C679.3 202.157 679.347 201.999 679.347 201.837C679.347 201.676 679.3 201.518 679.212 201.382C679.124 201.247 678.998 201.14 678.85 201.075L671.692 197.817Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M662.667 206C662.666 206.159 662.712 206.316 662.797 206.45C662.883 206.584 663.005 206.691 663.15 206.758L670.317 210.017C670.533 210.114 670.767 210.165 671.004 210.165C671.241 210.165 671.476 210.114 671.692 210.017L678.842 206.767C678.989 206.7 679.114 206.593 679.202 206.456C679.289 206.32 679.335 206.162 679.333 206" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M662.667 210.167C662.666 210.326 662.712 210.482 662.797 210.617C662.883 210.751 663.005 210.858 663.15 210.925L670.317 214.183C670.533 214.281 670.767 214.332 671.004 214.332C671.241 214.332 671.476 214.281 671.692 214.183L678.842 210.933C678.989 210.867 679.114 210.759 679.202 210.623C679.289 210.487 679.335 210.328 679.333 210.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+</g>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="18" font-weight="600" letter-spacing="0em"><tspan x="661" y="241.545">Segundo semestre 2026</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="661" y="267.591">01/08/2026 &#x2013; 20/12/2026</tspan></text>
+<text fill="#15803D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="661" y="292.591">Per&#xed;odo inactivo</tspan></text>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="661" y="317.591">Ver asignaturas</tspan></text>
+<path d="M1020 179.5H1336C1342.35 179.5 1347.5 184.649 1347.5 191V326C1347.5 332.351 1342.35 337.5 1336 337.5H1020C1013.65 337.5 1008.5 332.351 1008.5 326V191C1008.5 184.649 1013.65 179.5 1020 179.5Z" fill="white"/>
+<path d="M1020 179.5H1336C1342.35 179.5 1347.5 184.649 1347.5 191V326C1347.5 332.351 1342.35 337.5 1336 337.5H1020C1013.65 337.5 1008.5 332.351 1008.5 326V191C1008.5 184.649 1013.65 179.5 1020 179.5Z" stroke="#E2E8F0"/>
+<g clip-path="url(#clip6_13_157)">
+<path d="M1035.69 197.817C1035.47 197.718 1035.24 197.666 1035 197.666C1034.76 197.666 1034.53 197.718 1034.31 197.817L1027.17 201.067C1027.02 201.132 1026.89 201.239 1026.8 201.374C1026.72 201.509 1026.67 201.667 1026.67 201.829C1026.67 201.991 1026.72 202.149 1026.8 202.284C1026.89 202.42 1027.02 202.526 1027.17 202.592L1034.32 205.85C1034.53 205.949 1034.77 206 1035.01 206C1035.25 206 1035.48 205.949 1035.7 205.85L1042.85 202.6C1043 202.535 1043.12 202.428 1043.21 202.293C1043.3 202.157 1043.35 201.999 1043.35 201.837C1043.35 201.676 1043.3 201.518 1043.21 201.382C1043.12 201.247 1043 201.14 1042.85 201.075L1035.69 197.817Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M1026.67 206C1026.67 206.159 1026.71 206.316 1026.8 206.45C1026.88 206.584 1027.01 206.691 1027.15 206.758L1034.32 210.017C1034.53 210.114 1034.77 210.165 1035 210.165C1035.24 210.165 1035.48 210.114 1035.69 210.017L1042.84 206.767C1042.99 206.7 1043.11 206.593 1043.2 206.456C1043.29 206.32 1043.33 206.162 1043.33 206" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M1026.67 210.167C1026.67 210.326 1026.71 210.482 1026.8 210.617C1026.88 210.751 1027.01 210.858 1027.15 210.925L1034.32 214.183C1034.53 214.281 1034.77 214.332 1035 214.332C1035.24 214.332 1035.48 214.281 1035.69 214.183L1042.84 210.933C1042.99 210.867 1043.11 210.759 1043.2 210.623C1043.29 210.487 1043.33 210.328 1043.33 210.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+</g>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="18" font-weight="600" letter-spacing="0em"><tspan x="1025" y="241.545">Primer semestre 2026</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="1025" y="267.591">01/03/2026 &#x2013; 31/07/2026</tspan></text>
+<text fill="#15803D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1025" y="292.591">Per&#xed;odo inactivo</tspan></text>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="1025" y="317.591">Ver asignaturas</tspan></text>
+</g>
+<rect x="280.5" y="362.5" width="1079" height="131" rx="11.5" fill="white"/>
+<rect x="280.5" y="362.5" width="1079" height="131" rx="11.5" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="18" font-weight="600" letter-spacing="0em"><tspan x="305" y="404.545">Acciones del per&#xed;odo seleccionado</tspan></text>
+<g clip-path="url(#clip7_13_157)">
+<path d="M313 425.5H497C501.142 425.5 504.5 428.858 504.5 433V461C504.5 465.142 501.142 468.5 497 468.5H313C308.858 468.5 305.5 465.142 305.5 461V433C305.5 428.858 308.858 425.5 313 425.5Z" fill="white"/>
+<path d="M313 425.5H497C501.142 425.5 504.5 428.858 504.5 433V461C504.5 465.142 501.142 468.5 497 468.5H313C308.858 468.5 305.5 465.142 305.5 461V433C305.5 428.858 308.858 425.5 313 425.5Z" stroke="#64748B"/>
+<g clip-path="url(#clip8_13_157)">
+<path d="M371.067 444.747C370.969 444.308 370.984 443.852 371.11 443.421C371.236 442.99 371.469 442.598 371.786 442.281C372.104 441.964 372.497 441.732 372.928 441.607C373.359 441.482 373.815 441.468 374.253 441.567C374.494 441.189 374.827 440.879 375.219 440.664C375.612 440.449 376.052 440.336 376.5 440.336C376.948 440.336 377.388 440.449 377.781 440.664C378.173 440.879 378.506 441.189 378.747 441.567C379.185 441.468 379.642 441.482 380.074 441.607C380.506 441.732 380.899 441.965 381.217 442.283C381.535 442.601 381.768 442.994 381.893 443.426C382.018 443.858 382.032 444.314 381.933 444.753C382.31 444.994 382.621 445.327 382.836 445.719C383.051 446.112 383.163 446.552 383.163 447C383.163 447.448 383.051 447.888 382.836 448.281C382.621 448.673 382.31 449.005 381.933 449.247C382.032 449.685 382.018 450.141 381.893 450.572C381.768 451.003 381.536 451.396 381.219 451.714C380.902 452.031 380.509 452.264 380.078 452.39C379.647 452.516 379.192 452.531 378.753 452.433C378.513 452.812 378.18 453.124 377.787 453.339C377.393 453.555 376.952 453.669 376.503 453.669C376.055 453.669 375.613 453.555 375.22 453.339C374.827 453.124 374.494 452.812 374.253 452.433C373.815 452.531 373.359 452.517 372.928 452.393C372.497 452.268 372.104 452.036 371.786 451.719C371.469 451.402 371.236 451.009 371.11 450.578C370.984 450.147 370.969 449.692 371.067 449.253C370.687 449.013 370.374 448.68 370.157 448.286C369.94 447.892 369.826 447.45 369.826 447C369.826 446.55 369.94 446.108 370.157 445.714C370.374 445.32 370.687 444.987 371.067 444.747Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#0F172A"/>
+<path d="M379.167 445L375.5 448.667L373.833 447" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#0F172A"/>
+</g>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="392.5" y="452.091">Activar</tspan></text>
+<path d="M529 425.5H713C717.142 425.5 720.5 428.858 720.5 433V461C720.5 465.142 717.142 468.5 713 468.5H529C524.858 468.5 521.5 465.142 521.5 461V433C521.5 428.858 524.858 425.5 529 425.5Z" fill="white"/>
+<path d="M529 425.5H713C717.142 425.5 720.5 428.858 720.5 433V461C720.5 465.142 717.142 468.5 713 468.5H529C524.858 468.5 521.5 465.142 521.5 461V433C521.5 428.858 524.858 425.5 529 425.5Z" stroke="#64748B"/>
+<g clip-path="url(#clip9_13_157)">
+<path d="M603.116 443.541C603.468 443.189 603.667 442.711 603.667 442.212C603.667 441.714 603.469 441.236 603.116 440.884C602.764 440.531 602.286 440.333 601.788 440.333C601.289 440.333 600.811 440.531 600.459 440.883L591.561 449.783C591.407 449.937 591.292 450.127 591.228 450.336L590.347 453.237C590.33 453.295 590.329 453.356 590.344 453.414C590.358 453.473 590.389 453.526 590.431 453.569C590.474 453.611 590.527 453.641 590.585 453.656C590.644 453.671 590.705 453.669 590.763 453.652L593.665 452.772C593.873 452.708 594.063 452.595 594.218 452.441L603.116 443.541Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#0F172A"/>
+<path d="M599 442.333L601.667 445" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#0F172A"/>
+</g>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="613" y="452.091">Editar</tspan></text>
+<path d="M737 433C737 428.582 740.582 425 745 425H929C933.418 425 937 428.582 937 433V461C937 465.418 933.418 469 929 469H745C740.582 469 737 465.418 737 461V433Z" fill="#B91C1C"/>
+<path d="M804.167 446.333V450.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M806.833 446.333V450.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M810.167 443V452.333C810.167 452.687 810.026 453.026 809.776 453.276C809.526 453.526 809.187 453.667 808.833 453.667H802.167C801.813 453.667 801.474 453.526 801.224 453.276C800.974 453.026 800.833 452.687 800.833 452.333V443" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M799.5 443H811.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M802.833 443V441.667C802.833 441.313 802.974 440.974 803.224 440.724C803.474 440.474 803.813 440.333 804.167 440.333H806.833C807.187 440.333 807.526 440.474 807.776 440.724C808.026 440.974 808.167 441.313 808.167 441.667V443" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="821.5" y="452.091">Eliminar</tspan></text>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_13_157">
+<rect width="1440" height="1024" fill="white"/>
+</clipPath>
+<clipPath id="clip1_13_157">
+<rect width="20" height="20" fill="white" transform="translate(32 296)"/>
+</clipPath>
+<clipPath id="clip2_13_157">
+<rect width="1066" height="59" fill="white" transform="translate(280 96)"/>
+</clipPath>
+<clipPath id="clip3_13_157">
+<rect width="1068" height="159" fill="white" transform="translate(280 179)"/>
+</clipPath>
+<clipPath id="clip4_13_157">
+<rect width="20" height="20" fill="white" transform="translate(297 196)"/>
+</clipPath>
+<clipPath id="clip5_13_157">
+<rect width="20" height="20" fill="white" transform="translate(661 196)"/>
+</clipPath>
+<clipPath id="clip6_13_157">
+<rect width="20" height="20" fill="white" transform="translate(1025 196)"/>
+</clipPath>
+<clipPath id="clip7_13_157">
+<rect width="632" height="44" fill="white" transform="translate(305 425)"/>
+</clipPath>
+<clipPath id="clip8_13_157">
+<rect width="16" height="16" fill="white" transform="translate(368.5 439)"/>
+</clipPath>
+<clipPath id="clip9_13_157">
+<rect width="16" height="16" fill="white" transform="translate(589 439)"/>
+</clipPath>
+</defs>
+</svg>

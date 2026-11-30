@@ -1,0 +1,260 @@
+<svg width="1440" height="1024" viewBox="0 0 1440 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_13_351)">
+<rect width="1440" height="1024" fill="#F8FAFC"/>
+<rect width="248" height="1024" fill="#0F172A"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="16" y="59.1818">UniTrack</tspan></text>
+<text fill="#94A3B8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="16" y="93.8636">PER&#xcd;ODO ACTIVO</tspan></text>
+<rect x="16" y="113" width="216" height="64" rx="8" fill="#1E293B"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="28" y="138.591">Semestre 2027-1</tspan></text>
+<text fill="#CBD5E1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" letter-spacing="0em"><tspan x="28" y="161.864">Cambiar per&#xed;odo</tspan></text>
+<text fill="#94A3B8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="16" y="204.864">GENERAL</tspan></text>
+<path d="M16 232C16 227.582 19.5817 224 24 224H224C228.418 224 232 227.582 232 232V260C232 264.418 228.418 268 224 268H24C19.5817 268 16 264.418 16 260V232Z" fill="#0F172A"/>
+<path d="M35.3333 238.5H39.5C39.9602 238.5 40.3333 238.873 40.3333 239.333V245.167C40.3333 245.627 39.9602 246 39.5 246H35.3333C34.8731 246 34.5 245.627 34.5 245.167V239.333C34.5 238.873 34.8731 238.5 35.3333 238.5Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M44.5 238.5H48.6666C49.1269 238.5 49.5 238.873 49.5 239.333V241.833C49.5 242.294 49.1269 242.667 48.6666 242.667H44.5C44.0397 242.667 43.6666 242.294 43.6666 241.833V239.333C43.6666 238.873 44.0397 238.5 44.5 238.5Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M44.5 246H48.6666C49.1269 246 49.5 246.373 49.5 246.833V252.667C49.5 253.127 49.1269 253.5 48.6666 253.5H44.5C44.0397 253.5 43.6666 253.127 43.6666 252.667V246.833C43.6666 246.373 44.0397 246 44.5 246Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M35.3333 249.333H39.5C39.9602 249.333 40.3333 249.706 40.3333 250.167V252.667C40.3333 253.127 39.9602 253.5 39.5 253.5H35.3333C34.8731 253.5 34.5 253.127 34.5 252.667V250.167C34.5 249.706 34.8731 249.333 35.3333 249.333Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<text fill="#CBD5E1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="60" y="251.818">Inicio</tspan></text>
+<path d="M16 292C16 287.582 19.5817 284 24 284H224C228.418 284 232 287.582 232 292V320C232 324.418 228.418 328 224 328H24C19.5817 328 16 324.418 16 320V292Z" fill="#0F172A"/>
+<g clip-path="url(#clip1_13_351)">
+<path d="M42.6917 297.817C42.4745 297.718 42.2387 297.666 42 297.666C41.7614 297.666 41.5255 297.718 41.3083 297.817L34.1667 301.067C34.0188 301.132 33.8931 301.239 33.8048 301.374C33.7165 301.509 33.6696 301.667 33.6696 301.829C33.6696 301.991 33.7165 302.149 33.8048 302.284C33.8931 302.42 34.0188 302.526 34.1667 302.592L41.3167 305.85C41.5338 305.949 41.7697 306 42.0083 306C42.247 306 42.4829 305.949 42.7 305.85L49.85 302.6C49.9979 302.535 50.1236 302.428 50.2119 302.293C50.3001 302.157 50.3471 301.999 50.3471 301.837C50.3471 301.676 50.3001 301.518 50.2119 301.382C50.1236 301.247 49.9979 301.14 49.85 301.075L42.6917 297.817Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M33.6666 306C33.6662 306.159 33.7116 306.316 33.7972 306.45C33.8829 306.584 34.0053 306.691 34.15 306.758L41.3166 310.017C41.5326 310.114 41.767 310.165 42.0041 310.165C42.2412 310.165 42.4756 310.114 42.6916 310.017L49.8416 306.767C49.9891 306.7 50.1142 306.593 50.2015 306.456C50.2888 306.32 50.3346 306.162 50.3333 306" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M33.6666 310.167C33.6662 310.326 33.7116 310.482 33.7972 310.617C33.8829 310.751 34.0053 310.858 34.15 310.925L41.3166 314.183C41.5326 314.281 41.767 314.332 42.0041 314.332C42.2412 314.332 42.4756 314.281 42.6916 314.183L49.8416 310.933C49.9891 310.867 50.1142 310.759 50.2015 310.623C50.2888 310.487 50.3346 310.328 50.3333 310.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+</g>
+<text fill="#CBD5E1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="60" y="311.818">Per&#xed;odos</tspan></text>
+<path d="M16 352C16 347.582 19.5817 344 24 344H224C228.418 344 232 347.582 232 352V380C232 384.418 228.418 388 224 388H24C19.5817 388 16 384.418 16 380V352Z" fill="#0F172A"/>
+<path d="M42 360.167V373.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M48.6675 371.833C49.1093 371.833 49.5331 371.657 49.8454 371.345C50.1578 371.032 50.3333 370.609 50.3333 370.167V360.167C50.3333 359.725 50.1578 359.301 49.8454 358.988C49.5331 358.676 49.1093 358.5 48.6675 358.5L45.3333 358.502C44.6866 358.501 44.0487 358.652 43.4701 358.941C42.8916 359.23 42.3882 359.649 42 360.167C41.6118 359.649 41.1086 359.229 40.53 358.94C39.9515 358.651 39.3135 358.5 38.6666 358.5H35.3333C34.8913 358.5 34.4673 358.676 34.1548 358.988C33.8422 359.301 33.6666 359.725 33.6666 360.167V370.167C33.6666 370.609 33.8421 371.032 34.1545 371.345C34.4669 371.657 34.8906 371.833 35.3325 371.833H38.6666C39.3135 371.833 39.9515 371.984 40.53 372.273C41.1086 372.563 41.6118 372.983 42 373.5C42.3881 372.983 42.8913 372.563 43.4699 372.273C44.0485 371.984 44.6864 371.833 45.3333 371.833H48.6675Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<text fill="#CBD5E1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="60" y="371.818">Asignaturas</tspan></text>
+<path d="M16 412C16 407.582 19.5817 404 24 404H224C228.418 404 232 407.582 232 412V440C232 444.418 228.418 448 224 448H24C19.5817 448 16 444.418 16 440V412Z" fill="#2563EB"/>
+<path d="M38.6666 417.667V420.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M45.3334 417.667V420.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M36.1667 418.5H47.8333C48.7538 418.5 49.5 419.246 49.5 420.167V431.833C49.5 432.754 48.7538 433.5 47.8333 433.5H36.1667C35.2462 433.5 34.5 432.754 34.5 431.833V420.167C34.5 419.246 35.2462 418.5 36.1667 418.5Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M34.5 423.5H49.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M38.6666 426.833H38.675" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M42 426.833H42.0083" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M45.3334 426.833H45.3417" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M38.6666 430.167H38.675" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M42 430.167H42.0083" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M45.3334 430.167H45.3417" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="60" y="431.818">Calendario</tspan></text>
+<path d="M16 868C16 863.582 19.5817 860 24 860H224C228.418 860 232 863.582 232 868V896C232 900.418 228.418 904 224 904H24C19.5817 904 16 900.418 16 896V868Z" fill="#0F172A"/>
+<path d="M46.1667 878.667C46.1667 880.968 44.3012 882.833 42 882.833C39.6989 882.833 37.8334 880.968 37.8334 878.667C37.8334 876.365 39.6989 874.5 42 874.5C44.3012 874.5 46.1667 876.365 46.1667 878.667Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M48.6667 889.5C48.6667 887.732 47.9643 886.036 46.7141 884.786C45.4638 883.536 43.7682 882.833 42 882.833C40.2319 882.833 38.5362 883.536 37.286 884.786C36.0358 886.036 35.3334 887.732 35.3334 889.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<text fill="#CBD5E1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="60" y="887.818">Mi perfil</tspan></text>
+<path d="M16 928C16 923.582 19.5817 920 24 920H224C228.418 920 232 923.582 232 928V956C232 960.418 228.418 964 224 964H24C19.5817 964 16 960.418 16 956V928Z" fill="#0F172A"/>
+<path d="M45.3334 946.167L49.5 942L45.3334 937.833" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M49.5 942H39.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<path d="M39.5 949.5H36.1667C35.7246 949.5 35.3007 949.324 34.9882 949.012C34.6756 948.699 34.5 948.275 34.5 947.833V936.167C34.5 935.725 34.6756 935.301 34.9882 934.988C35.3007 934.676 35.7246 934.5 36.1667 934.5H39.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#CBD5E1"/>
+<text fill="#CBD5E1" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="60" y="947.818">Cerrar sesi&#xf3;n</tspan></text>
+<rect width="1192" height="64" transform="translate(248)" fill="white"/>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="280" y="37.0909">Calendario</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1336" y="37.0909">Estudiante</tspan></text>
+<g clip-path="url(#clip2_13_351)">
+<g clip-path="url(#clip3_13_351)">
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="280" y="123.182">Calendario acad&#xe9;mico</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="280" y="151.591">Evaluaciones programadas y eventos personalizados</tspan></text>
+</g>
+<path d="M1146 111.5C1146 107.082 1149.58 103.5 1154 103.5H1338C1342.42 103.5 1346 107.082 1346 111.5V139.5C1346 143.918 1342.42 147.5 1338 147.5H1154C1149.58 147.5 1146 143.918 1146 139.5V111.5Z" fill="#2563EB"/>
+<path d="M1207.33 125.5H1216.67" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M1212 120.833V130.167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="1228" y="130.591">+ Evento</tspan></text>
+</g>
+<g clip-path="url(#clip4_13_351)">
+<path d="M288 179.5H472C476.142 179.5 479.5 182.858 479.5 187V215C479.5 219.142 476.142 222.5 472 222.5H288C283.858 222.5 280.5 219.142 280.5 215V187C280.5 182.858 283.858 179.5 288 179.5Z" fill="white"/>
+<path d="M288 179.5H472C476.142 179.5 479.5 182.858 479.5 187V215C479.5 219.142 476.142 222.5 472 222.5H288C283.858 222.5 280.5 219.142 280.5 215V187C280.5 182.858 283.858 179.5 288 179.5Z" stroke="#64748B"/>
+<path d="M348 205.667L343.333 201L348 196.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#0F172A"/>
+<path d="M352.667 201H343.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#0F172A"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="364" y="206.091">Anterior</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" font-weight="600" letter-spacing="0em"><tspan x="496" y="209">Abril 2027</tspan></text>
+<path d="M631 179.5H815C819.142 179.5 822.5 182.858 822.5 187V215C822.5 219.142 819.142 222.5 815 222.5H631C626.858 222.5 623.5 219.142 623.5 215V187C623.5 182.858 626.858 179.5 631 179.5Z" fill="white"/>
+<path d="M631 179.5H815C819.142 179.5 822.5 182.858 822.5 187V215C822.5 219.142 819.142 222.5 815 222.5H631C626.858 222.5 623.5 219.142 623.5 215V187C623.5 182.858 626.858 179.5 631 179.5Z" stroke="#64748B"/>
+<path d="M684.5 205L688.5 201L684.5 197" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#0F172A"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="702.5" y="206.091">Siguiente</tspan></text>
+<path d="M839 187C839 182.582 842.582 179 847 179H1031C1035.42 179 1039 182.582 1039 187V215C1039 219.418 1035.42 223 1031 223H847C842.582 223 839 219.418 839 215V187Z" fill="white"/>
+<path d="M918.833 194.333V196.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1D4ED8"/>
+<path d="M924.167 194.333V196.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1D4ED8"/>
+<path d="M916.833 195H926.167C926.903 195 927.5 195.597 927.5 196.333V205.667C927.5 206.403 926.903 207 926.167 207H916.833C916.097 207 915.5 206.403 915.5 205.667V196.333C915.5 195.597 916.097 195 916.833 195Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1D4ED8"/>
+<path d="M915.5 199H927.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1D4ED8"/>
+<path d="M918.833 201.667H918.84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1D4ED8"/>
+<path d="M921.5 201.667H921.507" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1D4ED8"/>
+<path d="M924.167 201.667H924.173" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1D4ED8"/>
+<path d="M918.833 204.333H918.84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1D4ED8"/>
+<path d="M921.5 204.333H921.507" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1D4ED8"/>
+<path d="M924.167 204.333H924.173" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#1D4ED8"/>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="937.5" y="206.091">Hoy</tspan></text>
+</g>
+<g clip-path="url(#clip5_13_351)">
+<g clip-path="url(#clip6_13_351)">
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="344.5" y="260.591">Lun</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="498" y="260.591">Mar</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="652.5" y="260.591">Mi&#xe9;</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="806.5" y="260.591">Jue</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="962" y="260.591">Vie</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1114" y="260.591">S&#xe1;b</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1265.5" y="260.591">Dom</tspan></text>
+</g>
+<g clip-path="url(#clip7_13_351)">
+<rect x="280.5" y="264.5" width="153" height="87" fill="white"/>
+<rect x="280.5" y="264.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#64748B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="289" y="286.591">29</tspan></text>
+<rect x="434.5" y="264.5" width="153" height="87" fill="white"/>
+<rect x="434.5" y="264.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#64748B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="443" y="286.591">30</tspan></text>
+<rect x="588.5" y="264.5" width="153" height="87" fill="white"/>
+<rect x="588.5" y="264.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#64748B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="597" y="286.591">31</tspan></text>
+<rect x="742.5" y="264.5" width="153" height="87" fill="white"/>
+<rect x="742.5" y="264.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="751" y="286.591">1</tspan></text>
+<rect x="896.5" y="264.5" width="153" height="87" fill="white"/>
+<rect x="896.5" y="264.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="905" y="286.591">2</tspan></text>
+<rect x="1050.5" y="264.5" width="153" height="87" fill="white"/>
+<rect x="1050.5" y="264.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1059" y="286.591">3</tspan></text>
+<rect x="1204.5" y="264.5" width="153" height="87" fill="white"/>
+<rect x="1204.5" y="264.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1213" y="286.591">4</tspan></text>
+</g>
+<g clip-path="url(#clip8_13_351)">
+<rect x="280.5" y="352.5" width="153" height="87" fill="white"/>
+<rect x="280.5" y="352.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="289" y="374.591">5</tspan></text>
+<rect x="434.5" y="352.5" width="153" height="87" fill="white"/>
+<rect x="434.5" y="352.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="443" y="374.591">6</tspan></text>
+<rect x="588.5" y="352.5" width="153" height="87" fill="white"/>
+<rect x="588.5" y="352.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="597" y="374.591">7</tspan></text>
+<rect x="742.5" y="352.5" width="153" height="87" fill="white"/>
+<rect x="742.5" y="352.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="751" y="374.591">8</tspan></text>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="751" y="397.864">Control 1</tspan></text>
+<rect x="896.5" y="352.5" width="153" height="87" fill="white"/>
+<rect x="896.5" y="352.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="905" y="374.591">9</tspan></text>
+<rect x="1050.5" y="352.5" width="153" height="87" fill="white"/>
+<rect x="1050.5" y="352.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1059" y="374.591">10</tspan></text>
+<rect x="1204.5" y="352.5" width="153" height="87" fill="white"/>
+<rect x="1204.5" y="352.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1213" y="374.591">11</tspan></text>
+</g>
+<g clip-path="url(#clip9_13_351)">
+<rect x="280.5" y="440.5" width="153" height="87" fill="white"/>
+<rect x="280.5" y="440.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="289" y="462.591">12</tspan></text>
+<rect x="434.5" y="440.5" width="153" height="87" fill="white"/>
+<rect x="434.5" y="440.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="443" y="462.591">13</tspan></text>
+<rect x="588.5" y="440.5" width="153" height="87" fill="white"/>
+<rect x="588.5" y="440.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="597" y="462.591">14</tspan></text>
+<rect x="742.5" y="440.5" width="153" height="87" fill="#EFF6FF"/>
+<rect x="742.5" y="440.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="751" y="462.591">15</tspan></text>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="751" y="485.864">Certamen 1</tspan></text>
+<rect x="896.5" y="440.5" width="153" height="87" fill="white"/>
+<rect x="896.5" y="440.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="905" y="462.591">16</tspan></text>
+<rect x="1050.5" y="440.5" width="153" height="87" fill="white"/>
+<rect x="1050.5" y="440.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1059" y="462.591">17</tspan></text>
+<rect x="1204.5" y="440.5" width="153" height="87" fill="white"/>
+<rect x="1204.5" y="440.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1213" y="462.591">18</tspan></text>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="1213" y="485.864">Estudio</tspan></text>
+</g>
+<g clip-path="url(#clip10_13_351)">
+<rect x="280.5" y="528.5" width="153" height="87" fill="white"/>
+<rect x="280.5" y="528.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="289" y="550.591">19</tspan></text>
+<rect x="434.5" y="528.5" width="153" height="87" fill="white"/>
+<rect x="434.5" y="528.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="443" y="550.591">20</tspan></text>
+<rect x="588.5" y="528.5" width="153" height="87" fill="white"/>
+<rect x="588.5" y="528.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="597" y="550.591">21</tspan></text>
+<rect x="742.5" y="528.5" width="153" height="87" fill="white"/>
+<rect x="742.5" y="528.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="751" y="550.591">22</tspan></text>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="751" y="573.864">Control 2</tspan></text>
+<rect x="896.5" y="528.5" width="153" height="87" fill="white"/>
+<rect x="896.5" y="528.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="905" y="550.591">23</tspan></text>
+<rect x="1050.5" y="528.5" width="153" height="87" fill="white"/>
+<rect x="1050.5" y="528.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1059" y="550.591">24</tspan></text>
+<rect x="1204.5" y="528.5" width="153" height="87" fill="white"/>
+<rect x="1204.5" y="528.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1213" y="550.591">25</tspan></text>
+</g>
+<g clip-path="url(#clip11_13_351)">
+<rect x="280.5" y="616.5" width="153" height="87" fill="white"/>
+<rect x="280.5" y="616.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="289" y="638.591">26</tspan></text>
+<rect x="434.5" y="616.5" width="153" height="87" fill="white"/>
+<rect x="434.5" y="616.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="443" y="638.591">27</tspan></text>
+<rect x="588.5" y="616.5" width="153" height="87" fill="white"/>
+<rect x="588.5" y="616.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="597" y="638.591">28</tspan></text>
+<rect x="742.5" y="616.5" width="153" height="87" fill="white"/>
+<rect x="742.5" y="616.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="751" y="638.591">29</tspan></text>
+<rect x="896.5" y="616.5" width="153" height="87" fill="white"/>
+<rect x="896.5" y="616.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="905" y="638.591">30</tspan></text>
+<rect x="1050.5" y="616.5" width="153" height="87" fill="white"/>
+<rect x="1050.5" y="616.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#64748B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1059" y="638.591">1</tspan></text>
+<rect x="1204.5" y="616.5" width="153" height="87" fill="white"/>
+<rect x="1204.5" y="616.5" width="153" height="87" stroke="#E2E8F0"/>
+<text fill="#64748B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="1213" y="638.591">2</tspan></text>
+</g>
+</g>
+<rect x="280.5" y="728.5" width="1079" height="141" rx="11.5" fill="white"/>
+<rect x="280.5" y="728.5" width="1079" height="141" rx="11.5" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="18" font-weight="600" letter-spacing="0em"><tspan x="305" y="770.545">Pr&#xf3;ximas evaluaciones</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="305" y="806.318">15 de abril &#xb7; Certamen 1 &#xb7; Bases de Datos</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" letter-spacing="0em"><tspan x="305" y="841.318">22 de abril &#xb7; Control 2 &#xb7; Redes de Computadores</tspan></text>
+</g>
+<defs>
+<clipPath id="clip0_13_351">
+<rect width="1440" height="1024" fill="white"/>
+</clipPath>
+<clipPath id="clip1_13_351">
+<rect width="20" height="20" fill="white" transform="translate(32 296)"/>
+</clipPath>
+<clipPath id="clip2_13_351">
+<rect width="1066" height="59" fill="white" transform="translate(280 96)"/>
+</clipPath>
+<clipPath id="clip3_13_351">
+<rect width="850" height="59" fill="white" transform="translate(280 96)"/>
+</clipPath>
+<clipPath id="clip4_13_351">
+<rect width="759" height="44" fill="white" transform="translate(280 179)"/>
+</clipPath>
+<clipPath id="clip5_13_351">
+<rect width="1078" height="457" fill="white" transform="translate(280 247)"/>
+</clipPath>
+<clipPath id="clip6_13_351">
+<rect width="1078" height="17" fill="white" transform="translate(280 247)"/>
+</clipPath>
+<clipPath id="clip7_13_351">
+<rect width="1078" height="88" fill="white" transform="translate(280 264)"/>
+</clipPath>
+<clipPath id="clip8_13_351">
+<rect width="1078" height="88" fill="white" transform="translate(280 352)"/>
+</clipPath>
+<clipPath id="clip9_13_351">
+<rect width="1078" height="88" fill="white" transform="translate(280 440)"/>
+</clipPath>
+<clipPath id="clip10_13_351">
+<rect width="1078" height="88" fill="white" transform="translate(280 528)"/>
+</clipPath>
+<clipPath id="clip11_13_351">
+<rect width="1078" height="88" fill="white" transform="translate(280 616)"/>
+</clipPath>
+</defs>
+</svg>

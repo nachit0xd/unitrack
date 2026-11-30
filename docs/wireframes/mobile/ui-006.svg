@@ -1,0 +1,57 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_14_121)">
+<rect width="390" height="844" fill="#F8FAFC"/>
+<rect width="390" height="64" fill="#0F172A"/>
+<path d="M20 25H36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M20 32H36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M20 39H36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="305" y="37.8182">UniTrack</tspan></text>
+<g clip-path="url(#clip1_14_121)">
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="16" y="107.182">Asignaturas</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="16" y="143.591">Primer semestre 2027</tspan></text>
+<path d="M16 171C16 166.582 19.5817 163 24 163H208C212.418 163 216 166.582 216 171V199C216 203.418 212.418 207 208 207H24C19.5817 207 16 203.418 16 199V171Z" fill="#2563EB"/>
+<path d="M41.3333 185H50.6667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M46 180.333V189.667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="62" y="190.091">+ Nueva asignatura</tspan></text>
+<path d="M28 223.5H344C350.351 223.5 355.5 228.649 355.5 235V395C355.5 401.351 350.351 406.5 344 406.5H28C21.6487 406.5 16.5 401.351 16.5 395V235C16.5 228.649 21.6487 223.5 28 223.5Z" fill="white"/>
+<path d="M28 223.5H344C350.351 223.5 355.5 228.649 355.5 235V395C355.5 401.351 350.351 406.5 344 406.5H28C21.6487 406.5 16.5 401.351 16.5 395V235C16.5 228.649 21.6487 223.5 28 223.5Z" stroke="#E2E8F0"/>
+<path d="M43 244.167V257.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M49.6675 255.833C50.1094 255.833 50.5331 255.657 50.8455 255.345C51.1579 255.032 51.3333 254.609 51.3333 254.167V244.167C51.3333 243.725 51.1579 243.301 50.8455 242.988C50.5331 242.676 50.1094 242.5 49.6675 242.5L46.3333 242.502C45.6866 242.501 45.0487 242.652 44.4702 242.941C43.8916 243.23 43.3883 243.649 43 244.167C42.6119 243.649 42.1086 243.229 41.5301 242.94C40.9515 242.651 40.3135 242.5 39.6667 242.5H36.3333C35.8913 242.5 35.4674 242.676 35.1548 242.988C34.8423 243.301 34.6667 243.725 34.6667 244.167V254.167C34.6667 254.609 34.8421 255.032 35.1545 255.345C35.4669 255.657 35.8906 255.833 36.3325 255.833H39.6667C40.3135 255.833 40.9515 255.984 41.5301 256.273C42.1086 256.563 42.6119 256.983 43 257.5C43.3881 256.983 43.8914 256.563 44.4699 256.273C45.0485 255.984 45.6865 255.833 46.3333 255.833H49.6675Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="18" font-weight="600" letter-spacing="0em"><tspan x="33" y="285.545">Bases de Datos</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="33" y="311.591">INF-301</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="33" y="336.591">Escala: 1,00 &#x2013; 7,00</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="33" y="361.591">Nota de aprobaci&#xf3;n: 4,00</tspan></text>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="33" y="386.591">Ver asignatura</tspan></text>
+<path d="M28 423.5H344C350.351 423.5 355.5 428.649 355.5 435V595C355.5 601.351 350.351 606.5 344 606.5H28C21.6487 606.5 16.5 601.351 16.5 595V435C16.5 428.649 21.6487 423.5 28 423.5Z" fill="white"/>
+<path d="M28 423.5H344C350.351 423.5 355.5 428.649 355.5 435V595C355.5 601.351 350.351 606.5 344 606.5H28C21.6487 606.5 16.5 601.351 16.5 595V435C16.5 428.649 21.6487 423.5 28 423.5Z" stroke="#E2E8F0"/>
+<path d="M43 444.167V457.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M49.6675 455.833C50.1094 455.833 50.5331 455.657 50.8455 455.345C51.1579 455.032 51.3333 454.609 51.3333 454.167V444.167C51.3333 443.725 51.1579 443.301 50.8455 442.988C50.5331 442.676 50.1094 442.5 49.6675 442.5L46.3333 442.502C45.6866 442.501 45.0487 442.652 44.4702 442.941C43.8916 443.23 43.3883 443.649 43 444.167C42.6119 443.649 42.1086 443.229 41.5301 442.94C40.9515 442.651 40.3135 442.5 39.6667 442.5H36.3333C35.8913 442.5 35.4674 442.676 35.1548 442.988C34.8423 443.301 34.6667 443.725 34.6667 444.167V454.167C34.6667 454.609 34.8421 455.032 35.1545 455.345C35.4669 455.657 35.8906 455.833 36.3325 455.833H39.6667C40.3135 455.833 40.9515 455.984 41.5301 456.273C42.1086 456.563 42.6119 456.983 43 457.5C43.3881 456.983 43.8914 456.563 44.4699 456.273C45.0485 455.984 45.6865 455.833 46.3333 455.833H49.6675Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="18" font-weight="600" letter-spacing="0em"><tspan x="33" y="485.545">Ingenier&#xed;a de Software</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="33" y="511.591">INF-302</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="33" y="536.591">Escala: 1,00 &#x2013; 7,00</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="33" y="561.591">Nota de aprobaci&#xf3;n: 4,00</tspan></text>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="33" y="586.591">Ver asignatura</tspan></text>
+<path d="M28 623.5H344C350.351 623.5 355.5 628.649 355.5 635V795C355.5 801.351 350.351 806.5 344 806.5H28C21.6487 806.5 16.5 801.351 16.5 795V635C16.5 628.649 21.6487 623.5 28 623.5Z" fill="white"/>
+<path d="M28 623.5H344C350.351 623.5 355.5 628.649 355.5 635V795C355.5 801.351 350.351 806.5 344 806.5H28C21.6487 806.5 16.5 801.351 16.5 795V635C16.5 628.649 21.6487 623.5 28 623.5Z" stroke="#E2E8F0"/>
+<path d="M43 644.167V657.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M49.6675 655.833C50.1094 655.833 50.5331 655.657 50.8455 655.345C51.1579 655.032 51.3333 654.609 51.3333 654.167V644.167C51.3333 643.725 51.1579 643.301 50.8455 642.988C50.5331 642.676 50.1094 642.5 49.6675 642.5L46.3333 642.502C45.6866 642.501 45.0487 642.652 44.4702 642.941C43.8916 643.23 43.3883 643.649 43 644.167C42.6119 643.649 42.1086 643.229 41.5301 642.94C40.9515 642.651 40.3135 642.5 39.6667 642.5H36.3333C35.8913 642.5 35.4674 642.676 35.1548 642.988C34.8423 643.301 34.6667 643.725 34.6667 644.167V654.167C34.6667 654.609 34.8421 655.032 35.1545 655.345C35.4669 655.657 35.8906 655.833 36.3325 655.833H39.6667C40.3135 655.833 40.9515 655.984 41.5301 656.273C42.1086 656.563 42.6119 656.983 43 657.5C43.3881 656.983 43.8914 656.563 44.4699 656.273C45.0485 655.984 45.6865 655.833 46.3333 655.833H49.6675Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="18" font-weight="600" letter-spacing="0em"><tspan x="33" y="685.545">Redes de Computadores</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="33" y="711.591">INF-303</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="33" y="736.591">Escala: 1,00 &#x2013; 7,00</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="33" y="761.591">Nota de aprobaci&#xf3;n: 4,00</tspan></text>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="33" y="786.591">Ver asignatura</tspan></text>
+<path d="M28 823.5H344C350.351 823.5 355.5 828.649 355.5 835V995C355.5 1001.35 350.351 1006.5 344 1006.5H28C21.6487 1006.5 16.5 1001.35 16.5 995V835C16.5 828.649 21.6487 823.5 28 823.5Z" fill="white"/>
+<path d="M28 823.5H344C350.351 823.5 355.5 828.649 355.5 835V995C355.5 1001.35 350.351 1006.5 344 1006.5H28C21.6487 1006.5 16.5 1001.35 16.5 995V835C16.5 828.649 21.6487 823.5 28 823.5Z" stroke="#E2E8F0"/>
+<path d="M43 844.167V857.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+<path d="M49.6675 855.833C50.1094 855.833 50.5331 855.657 50.8455 855.345C51.1579 855.032 51.3333 854.609 51.3333 854.167V844.167C51.3333 843.725 51.1579 843.301 50.8455 842.988C50.5331 842.676 50.1094 842.5 49.6675 842.5L46.3333 842.502C45.6866 842.501 45.0487 842.652 44.4702 842.941C43.8916 843.23 43.3883 843.649 43 844.167C42.6119 843.649 42.1086 843.229 41.5301 842.94C40.9515 842.651 40.3135 842.5 39.6667 842.5H36.3333C35.8913 842.5 35.4674 842.676 35.1548 842.988C34.8423 843.301 34.6667 843.725 34.6667 844.167V854.167C34.6667 854.609 34.8421 855.032 35.1545 855.345C35.4669 855.657 35.8906 855.833 36.3325 855.833H39.6667C40.3135 855.833 40.9515 855.984 41.5301 856.273C42.1086 856.563 42.6119 856.983 43 857.5C43.3881 856.983 43.8914 856.563 44.4699 856.273C45.0485 855.984 45.6865 855.833 46.3333 855.833H49.6675Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#2563EB"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_14_121">
+<rect width="390" height="844" fill="white"/>
+</clipPath>
+<clipPath id="clip1_14_121">
+<rect width="390" height="780" fill="white" transform="translate(0 64)"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,20 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_14_326)">
+<rect width="390" height="844" fill="#F8FAFC"/>
+<rect width="390" height="64" fill="white"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="18" font-weight="600" letter-spacing="0em"><tspan x="16" y="38.5455">UniTrack</tspan></text>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="500" letter-spacing="0em"><tspan x="317" y="37.8182">Acceso</tspan></text>
+<text fill="#1D4ED8" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="64" font-weight="bold" letter-spacing="0em"><tspan x="16" y="141.773">404</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="28" font-weight="bold" letter-spacing="0em"><tspan x="16" y="200.182">P&#xe1;gina no encontrada</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="16" y="236.591">La p&#xe1;gina solicitada no est&#xe1; disponible.</tspan></text>
+<path d="M16 264C16 259.582 19.5817 256 24 256H208C212.418 256 216 259.582 216 264V292C216 296.418 212.418 300 208 300H24C19.5817 300 16 296.418 16 292V264Z" fill="#2563EB"/>
+<path d="M63 282.667L58.3334 278L63 273.333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M67.6667 278H58.3334" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="79" y="283.091">Volver al inicio</tspan></text>
+</g>
+<defs>
+<clipPath id="clip0_14_326">
+<rect width="390" height="844" fill="white"/>
+</clipPath>
+</defs>
+</svg>

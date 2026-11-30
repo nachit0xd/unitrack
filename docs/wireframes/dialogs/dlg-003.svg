@@ -1,0 +1,35 @@
+<svg width="560" height="494" viewBox="0 0 560 494" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="0.5" width="559" height="493" rx="15.5" fill="white"/>
+<rect x="0.5" y="0.5" width="559" height="493" rx="15.5" stroke="#E2E8F0"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="22" font-weight="600" letter-spacing="0em"><tspan x="25" y="46.5">Configurar escala</tspan></text>
+<text fill="#475569" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="25" y="81.5909">Funcionalidad Should &#xb7; Bases de Datos</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="25" y="114.591">Nota m&#xed;nima</tspan></text>
+<path d="M33 126.5H317C321.142 126.5 324.5 129.858 324.5 134V162C324.5 166.142 321.142 169.5 317 169.5H33C28.8579 169.5 25.5 166.142 25.5 162V134C25.5 129.858 28.8579 126.5 33 126.5Z" fill="white"/>
+<path d="M33 126.5H317C321.142 126.5 324.5 129.858 324.5 134V162C324.5 166.142 321.142 169.5 317 169.5H33C28.8579 169.5 25.5 166.142 25.5 162V134C25.5 129.858 28.8579 126.5 33 126.5Z" stroke="#64748B"/>
+<text fill="#64748B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="38" y="153.091">1,00</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="25" y="222.591">Nota m&#xe1;xima</tspan></text>
+<path d="M33 234.5H317C321.142 234.5 324.5 237.858 324.5 242V270C324.5 274.142 321.142 277.5 317 277.5H33C28.8579 277.5 25.5 274.142 25.5 270V242C25.5 237.858 28.8579 234.5 33 234.5Z" fill="white"/>
+<path d="M33 234.5H317C321.142 234.5 324.5 237.858 324.5 242V270C324.5 274.142 321.142 277.5 317 277.5H33C28.8579 277.5 25.5 274.142 25.5 270V242C25.5 237.858 28.8579 234.5 33 234.5Z" stroke="#64748B"/>
+<text fill="#64748B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="38" y="261.091">7,00</tspan></text>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="25" y="330.591">Nota de aprobaci&#xf3;n</tspan></text>
+<path d="M33 342.5H317C321.142 342.5 324.5 345.858 324.5 350V378C324.5 382.142 321.142 385.5 317 385.5H33C28.8579 385.5 25.5 382.142 25.5 378V350C25.5 345.858 28.8579 342.5 33 342.5Z" fill="white"/>
+<path d="M33 342.5H317C321.142 342.5 324.5 345.858 324.5 350V378C324.5 382.142 321.142 385.5 317 385.5H33C28.8579 385.5 25.5 382.142 25.5 378V350C25.5 345.858 28.8579 342.5 33 342.5Z" stroke="#64748B"/>
+<text fill="#64748B" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" letter-spacing="0em"><tspan x="38" y="369.091">4,00</tspan></text>
+<g clip-path="url(#clip0_15_216)">
+<path d="M33 425.5H217C221.142 425.5 224.5 428.858 224.5 433V461C224.5 465.142 221.142 468.5 217 468.5H33C28.8579 468.5 25.5 465.142 25.5 461V433C25.5 428.858 28.8579 425.5 33 425.5Z" fill="white"/>
+<path d="M33 425.5H217C221.142 425.5 224.5 428.858 224.5 433V461C224.5 465.142 221.142 468.5 217 468.5H33C28.8579 468.5 25.5 465.142 25.5 461V433C25.5 428.858 28.8579 425.5 33 425.5Z" stroke="#64748B"/>
+<path d="M94.5 443L86.5 451" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#0F172A"/>
+<path d="M86.5 443L94.5 451" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#0F172A"/>
+<text fill="#0F172A" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="106.5" y="452.091">Cancelar</tspan></text>
+<path d="M237 433C237 428.582 240.582 425 245 425H429C433.418 425 437 428.582 437 433V461C437 465.418 433.418 469 429 469H245C240.582 469 237 465.418 237 461V433Z" fill="#2563EB"/>
+<path d="M307.633 441C307.985 441.005 308.32 441.149 308.567 441.4L311.1 443.933C311.351 444.18 311.495 444.515 311.5 444.867V451.667C311.5 452.02 311.36 452.359 311.109 452.609C310.859 452.86 310.52 453 310.167 453H300.833C300.48 453 300.141 452.86 299.891 452.609C299.64 452.359 299.5 452.02 299.5 451.667V442.333C299.5 441.98 299.64 441.641 299.891 441.391C300.141 441.14 300.48 441 300.833 441H307.633Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M308.833 453V448.333C308.833 448.157 308.763 447.987 308.638 447.862C308.513 447.737 308.343 447.667 308.167 447.667H302.833C302.656 447.667 302.487 447.737 302.362 447.862C302.237 447.987 302.167 448.157 302.167 448.333V453" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path d="M302.167 441V443.667C302.167 443.843 302.237 444.013 302.362 444.138C302.487 444.263 302.656 444.333 302.833 444.333H307.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="321.5" y="452.091">Guardar</tspan></text>
+</g>
+<defs>
+<clipPath id="clip0_15_216">
+<rect width="412" height="44" fill="white" transform="translate(25 425)"/>
+</clipPath>
+</defs>
+</svg>
