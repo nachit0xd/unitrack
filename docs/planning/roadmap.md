@@ -12,7 +12,7 @@
 
 ## 1. Purpose and scope
 
-This roadmap translates the approved requirements, business rules, use cases, database, architecture, REST contract and UI specifications into an implementation sequence. Phase 0 is still open until the backlog, milestones, workflow and final review are completed. No application implementation is implied by this document.
+This roadmap translates the approved requirements, business rules, use cases, database, architecture, REST contract and UI specifications into an implementation sequence. The approved [Phase 0 review](phase-0-review.md) records the planning baseline and the conditions for starting implementation.
 
 The project remains a modular monolith with React/TypeScript, FastAPI, PostgreSQL, Docker Compose and GitHub Actions. The Spanish interface and English technical records are preserved. The MVP covers mandatory requirements; Should and Could work is conditional on remaining capacity and shall not displace core acceptance. No new feature scope is introduced.
 
@@ -24,7 +24,7 @@ Use incremental and iterative development with a lightweight Kanban board. Keep 
 
 | Phase | Milestone | Goal | Mandatory hours | All planned hours |
 |---|---|---|---:|---:|
-| PH-00 — Planning and Design | MS-00 | Approved design, backlog and development workflow | Already planned; remaining closeout excluded | — |
+| PH-00 — Planning and Design | MS-00 | Approved design, backlog and development workflow | Completed outside the implementation estimates | — |
 | PH-01 — Development Environment Setup | MS-01 | Reproducible local environment and automated baseline checks. | 17–28 | 17–28 |
 | PH-02 — Database Implementation | MS-02 | Versioned PostgreSQL schema and integrity verification. | 18–28 | 18–28 |
 | PH-03 — Backend Foundation and Authentication | MS-03 | Secure authenticated API foundation. | 26–41 | 28–44 |
@@ -205,4 +205,4 @@ Use stable task IDs and record scope, dependency, estimate and acceptance change
 
 ## 12. Status
 
-The approved roadmap defines the delivery priorities and preliminary estimates. The implementation tasks are tracked in the [issue backlog](https://github.com/nachit0xd/unitrack/issues) and the [development board](https://github.com/users/nachit0xd/projects/1). The [Phase 0 review](phase-0-review.md) records the remaining acceptance checks for MS-00. Implementation has not started.
+The approved roadmap defines the delivery priorities and preliminary estimates. The implementation tasks are tracked in the [issue backlog](https://github.com/nachit0xd/unitrack/issues) and the [development board](https://github.com/users/nachit0xd/projects/1). The [Phase 0 review](phase-0-review.md) records the verified acceptance checks. Implementation has not started.

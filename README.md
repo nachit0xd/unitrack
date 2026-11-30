@@ -125,15 +125,15 @@ reproducible development environment.
 
 ## Project Status
 
-**Current phase: Planning and Design**
+**Next phase: Development Environment Setup**
 
-The planning and design baseline is complete. The 53 implementation issues are organized in GitHub Projects, and the Phase 0 review tracks the remaining checks before MS-00 can close. Implementation has not started.
+The Phase 0 review has been accepted, and the 53 implementation issues are organized in GitHub Projects. After [MS-00 closes](https://github.com/nachit0xd/unitrack/milestone/1), development starts with TASK-101 and TASK-102. Implementation has not started.
 
 See the [development board](https://github.com/users/nachit0xd/projects/1), which requires access to the private project, the [issue backlog](https://github.com/nachit0xd/unitrack/issues), and the [milestones](https://github.com/nachit0xd/unitrack/milestones).
 
 ## Development Roadmap
 
-- [ ] Phase 0 - Planning and design
+- [x] Phase 0 - Planning and design
 - [ ] Phase 1 - Development environment setup
 - [ ] Phase 2 - Database implementation
 - [ ] Phase 3 - Backend foundation and authentication
