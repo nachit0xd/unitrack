@@ -153,6 +153,34 @@ and `backend/pyproject.toml`. Commit `backend/uv.lock` with any dependency
 changes. Use `uv add` for runtime dependencies and `uv add --dev` for
 development tools.
 
+## Frontend Development
+
+Use Node.js 24 and npm 11. The baseline uses Node.js 24.15.0 and
+npm 11.12.1, recorded in `frontend/.node-version` and
+`frontend/package.json`. From the repository root:
+
+```sh
+cd frontend
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Vite (usually `http://localhost:5173`).
+The home route shows UniTrack. An unknown route shows a Spanish fallback
+with a link back to the home page.
+
+Run these checks from `frontend/`:
+
+```sh
+npm run lint
+npm run format:check
+npm test
+npm run build
+```
+
+The build checks TypeScript before generating `frontend/dist/`.
+Update and commit `frontend/package-lock.json` with dependency changes.
+
 ## Project Status
 
 **Current phase: Development Environment Setup**
