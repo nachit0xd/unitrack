@@ -1,0 +1,31 @@
+[project]
+name = "unitrack-backend"
+version = "0.1.0"
+description = "UniTrack FastAPI backend"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "fastapi>=0.165.0",
+    "uvicorn>=0.55.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[[tool.uv.index]]
+url = "https://pypi.org/simple"
+default = true
+
+[tool.ruff]
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP"]
+
+[dependency-groups]
+dev = [
+    "anyio>=4.16.0",
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]

@@ -123,11 +123,43 @@ through a REST API.
 Docker Compose will be used to provide a consistent and
 reproducible development environment.
 
+## Backend Development
+
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and run these
+commands from the repository root:
+
+```powershell
+cd backend
+uv python install 3.13
+uv sync --locked
+uv run --locked uvicorn app.main:app --reload
+```
+
+`GET http://127.0.0.1:8000/health` returns HTTP 200 and
+`{"status":"ok"}` when the API process is responding. This endpoint can run
+independently of PostgreSQL.
+
+Run these checks from `backend/`:
+
+```powershell
+uv lock --check
+uv run --locked ruff check .
+uv run --locked ruff format --check .
+uv run --locked pytest
+```
+
+The backend targets Python 3.13, as recorded in `backend/.python-version`
+and `backend/pyproject.toml`. Commit `backend/uv.lock` with any dependency
+changes. Use `uv add` for runtime dependencies and `uv add --dev` for
+development tools.
+
 ## Project Status
 
-**Next phase: Development Environment Setup**
+**Current phase: Development Environment Setup**
 
-The Phase 0 review has been accepted, and the 53 implementation issues are organized in GitHub Projects. After [MS-00 closes](https://github.com/nachit0xd/unitrack/milestone/1), development starts with TASK-101 and TASK-102. Implementation has not started.
+The [Phase 0 milestone](https://github.com/nachit0xd/unitrack/milestone/1) is closed.
+Phase 1 begins with the backend and frontend foundations, tracked in
+[MS-01](https://github.com/nachit0xd/unitrack/milestone/2).
 
 See the [development board](https://github.com/users/nachit0xd/projects/1), which requires access to the private project, the [issue backlog](https://github.com/nachit0xd/unitrack/issues), and the [milestones](https://github.com/nachit0xd/unitrack/milestones).
 
